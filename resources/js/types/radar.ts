@@ -209,6 +209,17 @@ export type FieldSourceDto = {
     confidence: string;
 };
 
+export type QuarantineFitValue = 'alto' | 'médio' | 'baixo';
+
+/** Por que a rodada semanal selecionou o concurso — docs/01-modelo-de-dados.md → "Quarentena". */
+export type QuarantineInfoDto = {
+    found_at?: string;
+    why_selected?: string;
+    fit?: QuarantineFitValue | string;
+    fit_reason?: string;
+    sources?: string[];
+};
+
 export type ContestDto = {
     id: number;
     slug: string;
@@ -245,6 +256,8 @@ export type ContestDto = {
     enrollment_status: EnrollmentStatusValue;
     dismissed_at: string | null;
     dismissed_reason: string | null;
+    quarantined_at: string | null;
+    quarantine: QuarantineInfoDto | null;
     pinned_slot: number | null;
     hides_in_hours: number | null;
     events: ContestEventDto[];

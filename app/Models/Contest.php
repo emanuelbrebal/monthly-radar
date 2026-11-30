@@ -72,6 +72,8 @@ use Illuminate\Support\Carbon;
  * @property EnrollmentStatus $enrollment_status
  * @property Carbon|null $dismissed_at
  * @property string|null $dismissed_reason
+ * @property Carbon|null $quarantined_at
+ * @property array{found_at?: string, why_selected?: string, fit?: string, fit_reason?: string, sources?: array<int, string>}|null $quarantine
  * @property int|null $pinned_slot
  * @property Carbon $last_seen_at
  * @property Carbon|null $last_enriched_at
@@ -135,6 +137,8 @@ class Contest extends Model
         'enrollment_status',
         'dismissed_at',
         'dismissed_reason',
+        'quarantined_at',
+        'quarantine',
         'pinned_slot',
         'last_seen_at',
         'last_enriched_at',
@@ -177,6 +181,8 @@ class Contest extends Model
             'enrichment_status' => EnrichmentStatus::class,
             'enrollment_status' => EnrollmentStatus::class,
             'dismissed_at' => 'datetime',
+            'quarantined_at' => 'datetime',
+            'quarantine' => 'array',
             'pinned_slot' => 'integer',
             'last_seen_at' => 'datetime',
             'last_enriched_at' => 'datetime',
@@ -193,6 +199,13 @@ class Contest extends Model
     {
         static::saving(function (Contest $contest) {
             if ($contest->enrollment_status === EnrollmentStatus::Dismissed) {
+                $contest->pinned_slot = null;
+                // Descartar decide a quarentena: o concurso vai para o arquivo.
+                $contest->quarantined_at = null;
+            }
+
+            // Em quarentena nunca está na maleta.
+            if ($contest->quarantined_at !== null) {
                 $contest->pinned_slot = null;
             }
         });
@@ -313,7 +326,17 @@ class Contest extends Model
     }
 
     /**
-     * Escopo equivalente a ! isExpired() && ! isDismissed() — precisa bater
+     * Em quarentena? Achado pela rodada semanal e ainda sem decisão do dono
+     * (docs/01-modelo-de-dados.md → "Quarentena"). Fica fora da mesa e do
+     * arquivo até ser aprovado ou descartado.
+     */
+    public function isQuarantined(): bool
+    {
+        return $this->quarantined_at !== null;
+    }
+
+    /**
+     * Escopo equivalente a ! isExpired() && ! isDismissed() && ! isQuarantined() — precisa bater
      * com isExpired()/isDismissed() (teste de paridade).
      *
      * Segue a simplificação de docs/01-modelo-de-dados.md: encerramento
@@ -335,6 +358,7 @@ class Contest extends Model
         $enrolledStatuses = EnrollmentStatus::enrolledValues();
 
         return $query
+            ->whereNull('quarantined_at')
             ->where('enrollment_status', '!=', EnrollmentStatus::Dismissed->value)
             ->where(function (Builder $q) use ($enrolledStatuses, $cutoff, $registrationEndBoundary) {
                 $q->whereIn('enrollment_status', $enrolledStatuses)
@@ -353,8 +377,8 @@ class Contest extends Model
     }
 
     /**
-     * Arquivo: complemento exato de scopeVisible() — descartados e expirados
-     * pela regra das 24h. Subquery em vez de NOT(...) pra não perder linha na
+     * Arquivo: complemento exato de scopeVisible() fora da quarentena —
+     * descartados e expirados pela regra das 24h. Subquery em vez de NOT(...) pra não perder linha na
      * lógica de três valores do SQL com colunas nulas (teste de paridade).
      *
      * @param  Builder<Contest>  $query
@@ -362,7 +386,21 @@ class Contest extends Model
      */
     public function scopeArchived(Builder $query): Builder
     {
-        return $query->whereNotIn('id', static::query()->visible()->select('id'));
+        return $query
+            ->whereNull('quarantined_at')
+            ->whereNotIn('id', static::query()->visible()->select('id'));
+    }
+
+    /**
+     * Só os em quarentena, mais antigos primeiro (os parados há mais tempo
+     * pedem decisão primeiro).
+     *
+     * @param  Builder<Contest>  $query
+     * @return Builder<Contest>
+     */
+    public function scopeQuarantined(Builder $query): Builder
+    {
+        return $query->whereNotNull('quarantined_at')->orderBy('quarantined_at')->orderBy('id');
     }
 
     /**

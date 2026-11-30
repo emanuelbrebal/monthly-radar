@@ -56,6 +56,61 @@ class ContestSeeder extends Seeder
         $data = json_decode(File::get($path), true, flags: JSON_THROW_ON_ERROR);
 
         $this->seedFromArray($data);
+
+        $quarantinePath = database_path('seeders/data/contests-quarantine.json');
+
+        if (File::exists($quarantinePath)) {
+            $quarantine = json_decode(File::get($quarantinePath), true, flags: JSON_THROW_ON_ERROR);
+            $this->seedQuarantineFromArray($quarantine);
+        }
+    }
+
+    /**
+     * Concursos novos achados pela rodada semanal (docs/01-modelo-de-dados.md
+     * → "Quarentena"). Entram fora da mesa, com `quarantined_at`, até o dono
+     * aprovar ou descartar pela tela. A decisão do dono manda:
+     *
+     * - slug novo: criado em quarentena; curadoria do JSON (situação, pin,
+     *   descarte) é ignorada — quem decide é a tela.
+     * - ainda em quarentena: fatos e bloco `quarantine` atualizados.
+     * - já aprovado: só os fatos (igual ao seed principal).
+     * - descartado: não é tocado.
+     *
+     * @param  array{_meta?: array<string, mixed>, contests: array<int, array<string, mixed>>}  $data
+     */
+    public function seedQuarantineFromArray(array $data): void
+    {
+        $collectedBetween = $data['_meta']['collected_between'] ?? null;
+
+        foreach ($data['contests'] as $row) {
+            $quarantine = is_array($row['quarantine'] ?? null) ? $row['quarantine'] : [];
+            $row = array_merge($row, [
+                'enrollment_status' => EnrollmentStatus::NotEnrolled->value,
+                'dismissed_reason' => null,
+                'pinned_slot' => null,
+            ]);
+
+            $existing = Contest::query()->where('slug', $row['slug'])->first();
+
+            if ($existing === null) {
+                $this->createContest($row, $collectedBetween, $quarantine);
+
+                continue;
+            }
+
+            if ($existing->isDismissed()) {
+                continue;
+            }
+
+            $wasQuarantined = $existing->isQuarantined();
+            $this->refreshContest($existing, $row, $collectedBetween);
+
+            if ($wasQuarantined) {
+                $existing->refresh();
+                $existing->quarantine = $quarantine;
+                $existing->save();
+            }
+        }
     }
 
     /**
@@ -150,8 +205,9 @@ class ContestSeeder extends Seeder
 
     /**
      * @param  array<string, mixed>  $row
+     * @param  array<string, mixed>|null  $quarantine  não nulo = nasce em quarentena
      */
-    private function createContest(array $row, ?string $collectedBetween): void
+    private function createContest(array $row, ?string $collectedBetween, ?array $quarantine = null): void
     {
         $now = now();
         $sourceUrl = $row['source_url'] ?? null;
@@ -211,12 +267,28 @@ class ContestSeeder extends Seeder
                 'dismissed_at' => $isDismissed ? $now : null,
                 'dismissed_reason' => $row['dismissed_reason'] ?? null,
                 'pinned_slot' => $row['pinned_slot'] ?? null,
+                'quarantined_at' => $quarantine === null ? null : $this->quarantinedAt($quarantine),
+                'quarantine' => $quarantine,
                 'last_seen_at' => $now,
                 'last_enriched_at' => null,
             ],
         );
 
         app(ContestMerger::class)->apply($contest, $row['extra_events'] ?? [], origin: 'seed', created: true);
+    }
+
+    /**
+     * Data em que a rodada achou o concurso (`quarantine.found_at`), ou agora.
+     *
+     * @param  array<string, mixed>  $quarantine
+     */
+    private function quarantinedAt(array $quarantine): Carbon
+    {
+        $foundAt = $quarantine['found_at'] ?? null;
+
+        return is_string($foundAt) && $foundAt !== ''
+            ? Carbon::parse($foundAt, config('radar.timezone'))
+            : Carbon::now();
     }
 
     /**

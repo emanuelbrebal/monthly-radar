@@ -9,6 +9,7 @@ use App\Http\Controllers\Radar\EnrollmentController;
 use App\Http\Controllers\Radar\ExamResultController;
 use App\Http\Controllers\Radar\PinController;
 use App\Http\Controllers\Radar\PreferencesController;
+use App\Http\Controllers\Radar\QuarantineController;
 use App\Http\Controllers\Radar\RadarPageController;
 use App\Http\Controllers\Radar\RefreshTrackedController;
 use App\Http\Controllers\Radar\SweepController;
@@ -48,6 +49,11 @@ Route::middleware(['auth', 'verified'])->group(function () {
 
     // Tudo que saiu da mesa: descartados + expirados pela regra das 24h.
     Route::get('archive', [ArchiveController::class, 'index'])->name('archive.index');
+
+    // Quarentena: concursos novos da rodada semanal esperando aprovar ou
+    // descartar (descartar reusa contests.dismiss.store).
+    Route::get('quarantine', [QuarantineController::class, 'index'])->name('quarantine.index');
+    Route::post('contests/{contest}/quarantine/approve', [QuarantineController::class, 'approve'])->name('contests.quarantine.approve');
 
     // Folha A4 para imprimir e colar na parede (tasks/wall-sheet.md).
     Route::get('wall-sheet', [WallSheetController::class, 'index'])->name('wall-sheet.index');

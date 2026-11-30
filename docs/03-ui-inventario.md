@@ -165,6 +165,15 @@ Tudo que saiu da mesa: complemento exato de `Contest::visible()` (`scopeArchived
 - Clique abre o modal do dossiê **sem** o botão de maleta (`allowPin=false`). Checklist de situação e "trazer de volta" funcionam; marcar "inscrito" ou além num expirado devolve o concurso pra mesa.
 - Vazio: "Nada no arquivo."
 
+## Quarentena (`GET /quarantine`, 30/11/2026)
+
+Concursos novos da rodada semanal esperando decisão (docs/01 → "Quarentena"). Link "quarentena (N)" no masthead, entre painel e arquivo; o N vem da prop compartilhada `quarantineCount`.
+
+- Cartão por concurso, mais antigo primeiro: órgão · ano, tier, chip `fit alto/médio/baixo` (pos/info/neg), "há N dias"; título; banca, salário, local, situação com datas; "por que entrou" e "fit" do bloco `quarantine`; lacunas; fontes (host ↗).
+- Parado há 28+ dias: borda dupla em `ink` + carimbo `PEDE DECISÃO`, e o total no texto de abertura.
+- Ações: **aprovar · levar à mesa** e **descartar** (abre campo de motivo opcional, `confirmar descarte` / `cancelar`). Sem maleta aqui: só depois de aprovar.
+- Vazio: "Nada em quarentena. A próxima rodada roda no domingo."
+
 ## Painel (`GET /dashboard`, T7)
 
 Meu progresso nas provas. Link "painel" no masthead, ao lado de "arquivo". O login continua caindo na mesa (`/`).

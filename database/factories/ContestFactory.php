@@ -72,6 +72,24 @@ class ContestFactory extends Factory
         ]);
     }
 
+    /**
+     * Achado pela rodada semanal, esperando decisão (docs/01 → "Quarentena").
+     */
+    public function quarantined(?\DateTimeInterface $since = null): static
+    {
+        return $this->state(fn (array $attributes) => [
+            'quarantined_at' => $since ?? now(),
+            'quarantine' => [
+                'found_at' => ($since ?? now())->format('Y-m-d'),
+                'why_selected' => 'Analista de TI, salário alto',
+                'fit' => 'alto',
+                'fit_reason' => 'capital litorânea perto de Maceió',
+                'sources' => ['https://www.exemplo.gov.br/edital'],
+            ],
+            'pinned_slot' => null,
+        ]);
+    }
+
     public function enrolled(): static
     {
         return $this->state(fn (array $attributes) => [

@@ -67,6 +67,8 @@ class ContestPresenter
             'enrollment_status' => $contest->enrollment_status->value,
             'dismissed_at' => $contest->dismissed_at?->toIso8601String(),
             'dismissed_reason' => $contest->dismissed_reason,
+            'quarantined_at' => $contest->quarantined_at?->toIso8601String(),
+            'quarantine' => $contest->quarantine,
             'pinned_slot' => $contest->pinned_slot,
             'hides_in_hours' => $disappearsAt !== null && $disappearsAt->isFuture()
                 ? (int) ceil($now->diffInMinutes($disappearsAt, false) / 60)
