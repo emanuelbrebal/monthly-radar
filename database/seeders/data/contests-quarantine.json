@@ -1,0 +1,8 @@
+{
+  "_meta": {
+    "collected_between": null,
+    "origin": "weekly-sweep",
+    "note": "Quarentena (docs/01-modelo-de-dados.md → \"Quarentena\"): concursos novos achados pela rodada semanal agendada. O ContestSeeder cria cada um com quarantined_at; ele só vai pra mesa quando o Emanuel aprova na tela /quarantine (ou descarta, e vai pro arquivo). Mesmo schema do contests-seed.json, mais o bloco quarantine {found_at, why_selected, fit (alto/médio/baixo), fit_reason, sources[]}. Curadoria (enrollment_status, pinned_slot, dismissed_reason) é ignorada aqui. Depois de aprovado, a rodada pode mover o item para o contests-seed.json."
+  },
+  "contests": []
+}

@@ -3,6 +3,7 @@
 namespace App\Http\Controllers\Radar;
 
 use App\Exceptions\Radar\ContestDismissedException;
+use App\Exceptions\Radar\ContestQuarantinedException;
 use App\Exceptions\Radar\PinSlotsFullException;
 use App\Models\Contest;
 use App\Services\Radar\PinService;
@@ -27,7 +28,7 @@ class PinController
 
         try {
             $contest = $this->pins->pin($contest, $slot !== null ? (int) $slot : null);
-        } catch (ContestDismissedException|PinSlotsFullException $e) {
+        } catch (ContestDismissedException|ContestQuarantinedException|PinSlotsFullException $e) {
             return response()->json(['message' => $e->getMessage()], 422);
         }
 

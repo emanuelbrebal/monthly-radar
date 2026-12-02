@@ -1,12 +1,18 @@
-import { Link } from '@inertiajs/react';
+import { Link, usePage } from '@inertiajs/react';
 import type { ReactNode } from 'react';
 import { RadarMark } from '@/components/radar/RadarMark';
 
-export type RadarSection = 'mesa' | 'painel' | 'arquivo' | 'conta';
+export type RadarSection =
+    | 'mesa'
+    | 'painel'
+    | 'quarentena'
+    | 'arquivo'
+    | 'conta';
 
 const NAV: { section: RadarSection; label: string; href: string }[] = [
     { section: 'mesa', label: 'mesa', href: '/' },
     { section: 'painel', label: 'painel', href: '/dashboard' },
+    { section: 'quarentena', label: 'quarentena', href: '/quarantine' },
     { section: 'arquivo', label: 'arquivo', href: '/archive' },
     { section: 'conta', label: 'conta', href: '/settings/profile' },
 ];
@@ -23,6 +29,8 @@ type RadarHeaderProps = {
  * navegação, na mesma ordem, com a seção atual marcada (aria-current).
  */
 export function RadarHeader({ title, current, children }: RadarHeaderProps) {
+    const quarantineCount = usePage().props.quarantineCount ?? 0;
+
     return (
         <header className="shrink-0 border-b border-line-strong bg-paper px-6 py-3">
             <div className="flex flex-wrap items-center gap-4">
@@ -47,6 +55,15 @@ export function RadarHeader({ title, current, children }: RadarHeaderProps) {
                                         }`}
                                     >
                                         {item.label}
+                                        {item.section === 'quarentena' &&
+                                            quarantineCount > 0 && (
+                                                <span
+                                                    className="ml-1 tabular-nums"
+                                                    aria-label={`${quarantineCount} esperando decisão`}
+                                                >
+                                                    ({quarantineCount})
+                                                </span>
+                                            )}
                                     </Link>
                                 </li>
                             );

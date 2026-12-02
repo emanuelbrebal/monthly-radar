@@ -178,3 +178,64 @@ it('gives every contest in the seed file a valid tier', function () {
             ->and($row['tier_note'] ?? null)->not->toBeEmpty();
     }
 });
+
+function runQuarantineSeed(array ...$rows): void
+{
+    (new ContestSeeder)->seedQuarantineFromArray([
+        '_meta' => ['collected_between' => '2026-12-06/2026-12-06'],
+        'contests' => $rows,
+    ]);
+}
+
+it('creates contests from the quarantine file in quarantine, ignoring curation from the json', function () {
+    runQuarantineSeed(seedRow([
+        'slug' => 'novo-orgao-2027',
+        'quarantine' => ['found_at' => '2026-12-06', 'fit' => 'médio', 'why_selected' => 'Analista de TI'],
+    ]));
+
+    $contest = Contest::query()->where('slug', 'novo-orgao-2027')->sole();
+
+    expect($contest->isQuarantined())->toBeTrue()
+        ->and($contest->quarantined_at->toDateString())->toBe('2026-12-06')
+        ->and($contest->quarantine['fit'])->toBe('médio')
+        ->and($contest->enrollment_status)->toBe(EnrollmentStatus::NotEnrolled)
+        ->and($contest->pinned_slot)->toBeNull()
+        ->and(Contest::query()->visible()->count())->toBe(0);
+});
+
+it('refreshes facts of a quarantined contest without duplicating it', function () {
+    runQuarantineSeed(seedRow(['slug' => 'novo-orgao-2027', 'quarantine' => ['found_at' => '2026-12-06', 'fit' => 'baixo']]));
+    runQuarantineSeed(seedRow(['slug' => 'novo-orgao-2027', 'board' => 'Cebraspe', 'quarantine' => ['found_at' => '2026-12-06', 'fit' => 'alto']]));
+
+    $contest = Contest::query()->where('slug', 'novo-orgao-2027')->sole();
+
+    expect($contest->isQuarantined())->toBeTrue()
+        ->and($contest->board)->toBe('Cebraspe')
+        ->and($contest->quarantine['fit'])->toBe('alto');
+});
+
+it('respects the owner decision: approved stays on the desk, dismissed is not touched', function () {
+    runQuarantineSeed(
+        seedRow(['slug' => 'aprovado-2027', 'quarantine' => ['found_at' => '2026-12-06']]),
+        seedRow(['slug' => 'descartado-2027', 'quarantine' => ['found_at' => '2026-12-06']]),
+    );
+
+    $approved = Contest::query()->where('slug', 'aprovado-2027')->sole();
+    $approved->quarantined_at = null;
+    $approved->save();
+
+    $dismissed = Contest::query()->where('slug', 'descartado-2027')->sole();
+    $dismissed->enrollment_status = EnrollmentStatus::Dismissed;
+    $dismissed->save();
+
+    runQuarantineSeed(
+        seedRow(['slug' => 'aprovado-2027', 'board' => 'FCC', 'quarantine' => ['found_at' => '2026-12-13']]),
+        seedRow(['slug' => 'descartado-2027', 'board' => 'FCC', 'quarantine' => ['found_at' => '2026-12-13']]),
+    );
+
+    expect($approved->refresh()->isQuarantined())->toBeFalse()
+        ->and($approved->board)->toBe('FCC')
+        ->and($dismissed->refresh()->isDismissed())->toBeTrue()
+        ->and($dismissed->isQuarantined())->toBeFalse()
+        ->and($dismissed->board)->toBe('FGV');
+});

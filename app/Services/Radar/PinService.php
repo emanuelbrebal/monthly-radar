@@ -3,6 +3,7 @@
 namespace App\Services\Radar;
 
 use App\Exceptions\Radar\ContestDismissedException;
+use App\Exceptions\Radar\ContestQuarantinedException;
 use App\Exceptions\Radar\PinSlotsFullException;
 use App\Models\Contest;
 use Illuminate\Support\Facades\DB;
@@ -18,12 +19,17 @@ class PinService
      * Fixa no primeiro slot livre, ou no slot indicado.
      *
      * @throws ContestDismissedException concurso descartado não pode ser fixado.
+     * @throws ContestQuarantinedException concurso em quarentena não pode ser fixado.
      * @throws PinSlotsFullException maleta cheia (sem slot indicado) ou slot já ocupado.
      */
     public function pin(Contest $contest, ?int $slot = null): Contest
     {
         if ($contest->isDismissed()) {
             throw new ContestDismissedException('Concurso descartado não pode ser fixado.');
+        }
+
+        if ($contest->isQuarantined()) {
+            throw new ContestQuarantinedException('Concurso em quarentena: aprove antes de fixar.');
         }
 
         if ($slot === null) {
@@ -72,6 +78,14 @@ class PinService
         if (count($order) > Contest::PIN_SLOTS) {
             throw new InvalidArgumentException('Mais posições que slots disponíveis na maleta.');
         }
+
+        // Em quarentena não entra na maleta (mesma regra do pin()).
+        $blocked = Contest::query()
+            ->whereIn('id', array_filter($order, fn ($id) => $id !== null))
+            ->whereNotNull('quarantined_at')
+            ->pluck('id')
+            ->all();
+        $order = array_map(fn ($id) => in_array($id, $blocked, true) ? null : $id, $order);
 
         DB::transaction(function () use ($order) {
             $ids = array_values(array_filter($order, fn ($id) => $id !== null));

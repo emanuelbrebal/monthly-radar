@@ -84,6 +84,9 @@ Adicionados em 18/09/2026 para receber uma pesquisa feita fora do app (fora do f
 | confidence | string (`Confidence`) null | confiança geral da linha, quando não há `field_sources` granular (curadoria manual costuma vir sem isso) |
 | personal_notes | text null | resumo/observações pessoais — distinto de `dossier`, que é saída do agente de enriquecimento |
 
+| quarantined_at | timestamp null, index | não nulo = **em quarentena** (achado pela rodada semanal, esperando decisão do dono) — ver "Quarentena" abaixo |
+| quarantine | json null | por que a rodada selecionou: `{found_at, why_selected, fit (alto/médio/baixo), fit_reason, sources[]}`; fica como histórico depois de aprovar |
+
 `dismissed_reason` passou de `string(120)` para `text` — motivos reais de descarte da curadoria manual passam de 120 caracteres.
 
 ### `users` (coluna nova)
@@ -145,7 +148,22 @@ public function scopeVisible(Builder $q): Builder
 
 // só os descartados (para o toggle da caixa de itens); ignora a regra das 24h
 public function scopeDismissed(Builder $q): Builder
+
+// em quarentena? quarantined_at !== null
+public function isQuarantined(): bool
+
+// só os em quarentena, mais antigos primeiro
+public function scopeQuarantined(Builder $q): Builder
 ```
+
+### Quarentena (30/11/2026)
+
+Concurso novo achado pela rodada semanal agendada (tarefa do Claude, todo domingo) não entra direto na mesa: vai para `database/seeders/data/contests-quarantine.json` e o `ContestSeeder` o cria com `quarantined_at`. Mesa, arquivo e quarentena são **disjuntos e cobrem tudo**: `scopeVisible` e `scopeArchived` excluem `quarantined_at` não nulo (teste em `ContestQuarantineScopesTest`).
+
+- Aprovar (`POST /contests/{id}/quarantine/approve`): `quarantined_at = null`; o concurso cai na caixa de itens como "não inscrito". O bloco `quarantine` fica como histórico.
+- Descartar: o mesmo `POST /contests/{id}/dismiss`. `Contest::booted()` limpa `quarantined_at` ao descartar → vai pro arquivo.
+- Em quarentena nunca está na maleta: `booted()` solta o pin, `PinService::pin()` recusa (`ContestQuarantinedException` → 422) e `reorder()` ignora o id.
+- Seeder da quarentena (`seedQuarantineFromArray`): slug novo nasce em quarentena (curadoria do JSON ignorada); ainda em quarentena → fatos e bloco atualizados; já aprovado → só fatos; descartado → intocado. A decisão do dono sempre manda.
 
 Observações:
 - `scopeVisible` usa `coalesce(closed_at, (registration_end + interval '1 day') at time zone 'America/Maceio')` para o encerramento efetivo. Status "fechado ou posterior" no SQL = `status in (...) OR registration_end < current_date local`.
