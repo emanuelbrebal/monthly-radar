@@ -1,8 +1,304 @@
 {
   "_meta": {
-    "collected_between": null,
+    "collected_between": "2026-12-06/2026-12-06",
     "origin": "weekly-sweep",
-    "note": "Quarentena (docs/01-modelo-de-dados.md → \"Quarentena\"): concursos novos achados pela rodada semanal agendada. O ContestSeeder cria cada um com quarantined_at; ele só vai pra mesa quando o Emanuel aprova na tela /quarantine (ou descarta, e vai pro arquivo). Mesmo schema do contests-seed.json, mais o bloco quarantine {found_at, why_selected, fit (alto/médio/baixo), fit_reason, sources[]}. Curadoria (enrollment_status, pinned_slot, dismissed_reason) é ignorada aqui. Depois de aprovado, a rodada pode mover o item para o contests-seed.json."
+    "note": "Quarentena (docs/01-modelo-de-dados.md → \"Quarentena\"): concursos novos achados pela rodada semanal agendada. O ContestSeeder cria cada um com quarantined_at; ele só vai pra mesa quando o Emanuel aprova na tela /quarantine (ou descarta, e vai pro arquivo). Mesmo schema do contests-seed.json, mais o bloco quarantine {found_at, why_selected, fit (alto/médio/baixo), fit_reason, sources[]}. Curadoria (enrollment_status, pinned_slot, dismissed_reason) é ignorada aqui. Depois de aprovado, a rodada pode mover o item para o contests-seed.json. Rodada semanal de 06/12/2026: primeira rodada com quarentena; entram Cofen (Analista de Sistemas/TIC, DF), DPDF (Desenvolvimento de Sistemas, DF), DPE-PB (Desenvolvimento/Segurança, João Pessoa), Confef (Analista de Sistemas, DF) e TCE-ES (seleção temporária, Desenvolvedor C#, Vitória). Fora por critério: prefeituras pequenas, cargos de professor, IFs fora do Nordeste, SP/RJ (Coren-SP, SP-Águas, CETESB, Italva), Banestes (inscrições até 11/12) e ABDI (inscrições encerradas em 10/11)."
   },
-  "contests": []
+  "contests": [
+    {
+      "slug": "cofen-analista-ti-2026",
+      "organ": "Conselho Federal de Enfermagem",
+      "organ_acronym": "COFEN",
+      "year": 2026,
+      "title": "Cofen — Analista de Sistemas / Analista de TI e Comunicação",
+      "board": "Instituto Quadrix",
+      "areas": ["development", "infrastructure", "support"],
+      "status": "registration_open",
+      "registration_start": "2026-11-26",
+      "registration_end": "2027-01-11",
+      "exam_date": "2027-02-28",
+      "fee_cents": 10000,
+      "salary_min_cents": 1895052,
+      "salary_max_cents": null,
+      "salary_note": "Salário-base de R$ 18.950,52 para todos os cargos do edital, 40 h/semana.",
+      "it_vacancies": 1,
+      "immediate_vacancies": 1,
+      "regime": "clt",
+      "sphere": "federal",
+      "education_level": "superior",
+      "is_it_role": true,
+      "tier": "alto",
+      "tier_note": "Conselho federal de R$ 19 mil em Brasília, CLT. Analista de Sistemas é só cadastro de reserva; TIC tem 1 vaga imediata.",
+      "locations": ["Brasília/DF"],
+      "states": ["DF"],
+      "nationwide": false,
+      "exam_city": "Brasília",
+      "edital_url": "https://www.cofen.gov.br/edital-no-1-2026-concurso-publico-para-provimento-de-vagas-e-formacao-de-cadastro-dereserva-para-cargos-de-nivel-superior/",
+      "registration_url": null,
+      "source_checked_at": "2026-12-06",
+      "confidence": "medium",
+      "source_url": "https://www.pciconcursos.com.br/noticias/cofen-df-abre-concurso-publico-com-salarios-de-18950-para-diversos-cargos-de-nivel-superior",
+      "summary": [
+        "Edital nº 1/2026 (Quadrix), só nível superior: Analista de TI e Comunicação com 1 vaga imediata + CR; Analista de Sistemas e Analista de Suporte só com cadastro de reserva.",
+        "Inscrições das 10h de 26/11/2026 às 23h de 11/01/2027, taxa de R$ 100; prova em 28/02/2027 à tarde, no DF (locais em 23/02).",
+        "Regime CLT com contrato de experiência de 90 dias; não é cargo estatutário."
+      ],
+      "divergences": [],
+      "gaps": [
+        "Lotação exata (sede do Cofen, Brasília, presumida).",
+        "Página do edital no site do Cofen aparece no menu, mas o PDF não foi aberto; dados vêm do agregador."
+      ],
+      "extra_events": [
+        { "type": "registration_end", "date": "2027-01-11", "label": "fim das inscrições (23h)" },
+        { "type": "other", "date": "2027-02-23", "label": "divulgação dos locais de prova" }
+      ],
+      "quarantine": {
+        "found_at": "2026-12-06",
+        "why_selected": "Analista de Sistemas / Analista de TI e Comunicação no Cofen (Quadrix), R$ 18.950,52, Brasília/DF, inscrições até 11/01/2027.",
+        "fit": "alto",
+        "fit_reason": "Salário de nível BACEN/ANPD e lotação no DF; contra: CLT e poucas vagas (TIC 1, Sistemas só CR).",
+        "sources": [
+          "https://www.pciconcursos.com.br/noticias/cofen-df-abre-concurso-publico-com-salarios-de-18950-para-diversos-cargos-de-nivel-superior",
+          "https://www.cofen.gov.br/edital-no-1-2026-concurso-publico-para-provimento-de-vagas-e-formacao-de-cadastro-dereserva-para-cargos-de-nivel-superior/",
+          "https://www.direcaoconcursos.com.br/noticias/edital-concurso-cofen-publicado-2026"
+        ]
+      }
+    },
+    {
+      "slug": "dpdf-analista-ti-2026",
+      "organ": "Defensoria Pública do Distrito Federal",
+      "organ_acronym": "DPDF",
+      "year": 2026,
+      "title": "DPDF — Analista de Apoio à Assistência Judiciária, Informática: Desenvolvimento de Sistemas",
+      "board": "Instituto ACCESS",
+      "areas": ["development", "data", "infrastructure"],
+      "status": "registration_open",
+      "registration_start": "2026-12-03",
+      "registration_end": "2027-01-07",
+      "exam_date": "2027-02-21",
+      "fee_cents": 11000,
+      "salary_min_cents": 1151495,
+      "salary_max_cents": null,
+      "salary_note": "R$ 11.514,95 (vencimento R$ 8.731,96 + gratificação judiciária R$ 600 + GADP R$ 2.182,99) + auxílio-alimentação R$ 1.701,41 ≈ R$ 13.216,36.",
+      "it_vacancies": 3,
+      "immediate_vacancies": 1,
+      "reserve_vacancies": 50,
+      "regime": "unknown",
+      "sphere": "distrital",
+      "education_level": "superior",
+      "is_it_role": true,
+      "tier": "intermediario",
+      "tier_note": "Distrital de R$ 11,5 mil (R$ 13,2 mil com auxílio), 1 vaga imediata por especialidade de TI + 50 de CR em Desenvolvimento.",
+      "locations": ["Brasília/DF"],
+      "states": ["DF"],
+      "nationwide": false,
+      "essay_exam_date": "2027-02-21",
+      "exam_city": "Brasília",
+      "edital_url": "https://cdn.direcaoconcursos.com.br/uploads/2026/10/DPDF-out.pdf",
+      "registration_url": null,
+      "source_checked_at": "2026-12-06",
+      "confidence": "medium",
+      "source_url": "https://www.direcaoconcursos.com.br/noticias/edital-concurso-dpdf-publicado",
+      "summary": [
+        "Edital nº 1 (Instituto ACCESS): Informática tem 1 vaga imediata em cada área — Desenvolvimento de Sistemas, Banco de Dados e Redes; Desenvolvimento soma 50 de cadastro de reserva.",
+        "Inscrições de 03/12/2026 a 07/01/2027, taxa de R$ 110 (boleto ou Pix até 08/01); provas objetiva e discursiva em 21/02/2027, no DF.",
+        "Jornada de 35 h/semana (7 h corridas)."
+      ],
+      "divergences": [],
+      "gaps": [
+        "Regime e lotação não confirmados no edital (presumido estatutário distrital, em Brasília).",
+        "Edital visto em cópia hospedada por agregador."
+      ],
+      "extra_events": [
+        { "type": "registration_end", "date": "2027-01-07", "label": "fim das inscrições" },
+        { "type": "fee_deadline", "date": "2027-01-08", "label": "último dia para pagar a taxa" }
+      ],
+      "quarantine": {
+        "found_at": "2026-12-06",
+        "why_selected": "Analista de Apoio – Informática: Desenvolvimento de Sistemas na DPDF (Instituto ACCESS), R$ 11.514,95 + auxílio, Brasília/DF, inscrições até 07/01/2027.",
+        "fit": "alto",
+        "fit_reason": "Cargo exato de Desenvolvimento, DF e ~R$ 13,2 mil; prova em 21/02 não colide com TJPB (24/01).",
+        "sources": [
+          "https://www.pciconcursos.com.br/noticias/defensoria-publica-do-distrito-federal-df-abre-concurso-com-iniciais-que-superam-11-mil",
+          "https://www.direcaoconcursos.com.br/noticias/edital-concurso-dpdf-publicado",
+          "https://cdn.direcaoconcursos.com.br/uploads/2026/10/DPDF-out.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "dpe-pb-analista-ti-2026",
+      "organ": "Defensoria Pública do Estado da Paraíba",
+      "organ_acronym": "DPE-PB",
+      "year": 2026,
+      "title": "DPE-PB — Analista da Defensoria, Desenvolvimento de Sistemas / Segurança da Informação",
+      "board": "FCC",
+      "areas": ["development", "security", "infrastructure"],
+      "status": "registration_open",
+      "registration_start": "2026-12-02",
+      "registration_end": "2027-01-04",
+      "exam_date": "2027-02-28",
+      "fee_cents": 12300,
+      "salary_min_cents": 519750,
+      "salary_max_cents": null,
+      "salary_note": "Remuneração inicial de R$ 5.197,50 + vantagens previstas em lei.",
+      "it_vacancies": 3,
+      "immediate_vacancies": 3,
+      "regime": "unknown",
+      "sphere": "estadual",
+      "education_level": "superior",
+      "is_it_role": true,
+      "tier": "entrada",
+      "tier_note": "Estadual de R$ 5,2 mil, FCC, 1 vaga por especialidade de TI.",
+      "locations": ["Paraíba"],
+      "states": ["PB"],
+      "nationwide": false,
+      "exam_city": "João Pessoa",
+      "essay_exam_date": "2027-02-28",
+      "edital_url": "https://www.concursosfcc.com.br/concursos/dpepb126/index.html",
+      "registration_url": "https://www.concursosfcc.com.br/concursos/dpepb126/index.html",
+      "source_checked_at": "2026-12-06",
+      "confidence": "medium",
+      "source_url": "https://www.direcaoconcursos.com.br/noticias/concurso-dpe-pb-inscricoes-reabertas",
+      "summary": [
+        "Edital nº 01/2026 (FCC): Analista da Defensoria com 1 vaga + CR em Desenvolvimento de Sistemas, Segurança da Informação e Suporte/Infraestrutura de Redes.",
+        "Retificação de 27/11/2026 reabriu as inscrições: 02/12/2026 a 04/01/2027, taxa de R$ 123 (boleto até 05/01); isenção só em 02–03/12.",
+        "Provas objetiva e discursiva em 28/02/2027, em João Pessoa; gabarito em 01/03, resultado das provas em 28/04 e final em 18/08/2027."
+      ],
+      "divergences": [],
+      "gaps": ["Regime e lotação (sede em João Pessoa presumida).", "Motivo da reabertura não informado."],
+      "extra_events": [
+        { "type": "registration_end", "date": "2027-01-04", "label": "fim das inscrições (reabertura)" },
+        { "type": "fee_deadline", "date": "2027-01-05", "label": "último dia para pagar a taxa" },
+        { "type": "result", "date": "2027-03-01", "label": "gabarito preliminar" }
+      ],
+      "quarantine": {
+        "found_at": "2026-12-06",
+        "why_selected": "Analista da Defensoria – Desenvolvimento de Sistemas / Segurança da Informação na DPE-PB (FCC), R$ 5.197,50, João Pessoa/PB, inscrições reabertas até 04/01/2027.",
+        "fit": "médio",
+        "fit_reason": "João Pessoa é capital litorânea perto de Maceió e o cargo é de Desenvolvimento, mas o salário é o mais baixo do radar e há 1 vaga.",
+        "sources": [
+          "https://www.pciconcursos.com.br/noticias/dpe-pb-abre-concurso-publico-com-salarios-de-ate-5197",
+          "https://www.direcaoconcursos.com.br/noticias/concurso-dpe-pb-inscricoes-reabertas",
+          "https://cdn.direcaoconcursos.com.br/uploads/2026/11/dpepb126_edital_4_de_retificacao_27_11_2026.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "confef-analista-sistemas-2026",
+      "organ": "Conselho Federal de Educação Física",
+      "organ_acronym": "CONFEF",
+      "year": 2026,
+      "title": "Confef — Analista de Sistemas",
+      "board": "Instituto Quadrix",
+      "areas": ["development", "infrastructure", "support"],
+      "status": "registration_open",
+      "registration_start": "2026-12-02",
+      "registration_end": "2027-01-11",
+      "exam_date": "2027-03-07",
+      "fee_cents": 7000,
+      "salary_min_cents": null,
+      "salary_max_cents": 935000,
+      "salary_note": "Faixa geral do edital de R$ 4.240,00 a R$ 9.350,00; R$ 9.350 é o teto para nível superior — valor exato do Analista de Sistemas não confirmado.",
+      "it_vacancies": 3,
+      "immediate_vacancies": 1,
+      "regime": "clt",
+      "sphere": "federal",
+      "education_level": "superior",
+      "is_it_role": true,
+      "tier": "entrada",
+      "tier_note": "Conselho federal, CLT, até R$ 9,35 mil, 1 vaga de Analista de Sistemas.",
+      "locations": ["Brasília/DF"],
+      "states": ["DF"],
+      "nationwide": false,
+      "exam_city": "Brasília",
+      "edital_url": "https://arquivos.qconcursos.com/f/edital-concurso-confef-2026.pdf",
+      "registration_url": null,
+      "source_checked_at": "2026-12-06",
+      "confidence": "low",
+      "source_url": "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
+      "summary": [
+        "Edital nº 1 com 32 vagas + CR; TI de nível superior: 1 vaga cada em Analista de Sistemas, Analista de Infraestrutura e Rede e Analista de Suporte.",
+        "Inscrições das 10h de 02/12/2026 às 23h de 11/01/2027, taxa de R$ 70 (pagamento até 12/01); prova em 07/03/2027, no DF.",
+        "Regime CLT."
+      ],
+      "divergences": [],
+      "gaps": [
+        "Banca: Quadrix segundo notícia de 18/08/2026 (dispensa no DOU); a notícia do edital não nomeia a banca.",
+        "Salário exato do Analista de Sistemas.",
+        "Edital visto só em cópia do Qconcursos."
+      ],
+      "extra_events": [
+        { "type": "registration_end", "date": "2027-01-11", "label": "fim das inscrições (23h)" },
+        { "type": "fee_deadline", "date": "2027-01-12", "label": "último dia para pagar a taxa" }
+      ],
+      "quarantine": {
+        "found_at": "2026-12-06",
+        "why_selected": "Analista de Sistemas no Confef (Quadrix, a confirmar), até R$ 9.350, Brasília/DF, inscrições até 11/01/2027.",
+        "fit": "baixo",
+        "fit_reason": "DF é aceitável, mas CLT, salário de até R$ 9,35 mil e 1 vaga; fica abaixo do TJPB no custo-benefício.",
+        "sources": [
+          "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
+          "https://folha.qconcursos.com/n/concurso-confef-2026-banca-definida"
+        ]
+      }
+    },
+    {
+      "slug": "tce-es-pss-ti-2026",
+      "organ": "Tribunal de Contas do Estado do Espírito Santo",
+      "organ_acronym": "TCE-ES",
+      "year": 2026,
+      "title": "TCE-ES — Técnico de Nível Superior (temporário), Desenvolvedor C# Full Stack",
+      "board": null,
+      "areas": ["development", "infrastructure", "data"],
+      "status": "registration_open",
+      "registration_start": "2026-11-16",
+      "registration_end": "2026-12-18",
+      "exam_date": null,
+      "fee_cents": 0,
+      "salary_min_cents": 1764521,
+      "salary_max_cents": null,
+      "salary_note": "R$ 17.645,21 + auxílio-alimentação R$ 2.217,82 + auxílio-saúde (por idade) + auxílio-creche R$ 1.194,94 quando aplicável.",
+      "it_vacancies": 16,
+      "immediate_vacancies": 16,
+      "regime": "temporary",
+      "sphere": "estadual",
+      "education_level": "superior",
+      "is_it_role": true,
+      "tier": "alto",
+      "tier_note": "Salário de R$ 17,6 mil, mas contrato temporário (até 36 meses + 36) e seleção só por pontuação de experiência e títulos.",
+      "locations": ["Vitória/ES"],
+      "states": ["ES"],
+      "nationwide": false,
+      "edital_url": null,
+      "registration_url": "https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026",
+      "source_checked_at": "2026-12-06",
+      "confidence": "medium",
+      "source_url": "https://folha.qconcursos.com/n/tribunal-de-contas-do-estado-do-espirito-santo-abre-concurso-com-16-vagas-para-tecnico-de-nivel-superior",
+      "summary": [
+        "Processo Seletivo Simplificado TCEES 2/2026, contratação temporária para a Secretaria Geral de TI: Desenvolvedor C# Full Stack (15 vagas + CR), Infraestrutura de TI (1 + CR) e Inteligência Artificial (só CR).",
+        "Sem prova: classificação pela experiência e qualificação declaradas na inscrição (até 100 pontos; zero elimina).",
+        "Inscrições gratuitas até 17h de 18/12/2026 em selecao.es.gov.br; 40 h/semana presencial; contrato de até 36 meses, prorrogável por igual período."
+      ],
+      "divergences": [],
+      "gaps": [
+        "Lotação (sede do TCE-ES, Vitória, presumida).",
+        "Critérios de pontuação e exigência de diploma na contratação não conferidos no edital.",
+        "URL do edital no site do TCE-ES não localizada."
+      ],
+      "extra_events": [
+        { "type": "registration_end", "date": "2026-12-18", "label": "fim das inscrições (17h)" }
+      ],
+      "quarantine": {
+        "found_at": "2026-12-06",
+        "why_selected": "Técnico de Nível Superior – Desenvolvedor C# Full Stack no TCE-ES (seleção simplificada), R$ 17.645,21 + auxílios, Vitória/ES, inscrições até 18/12/2026.",
+        "fit": "baixo",
+        "fit_reason": "Salário alto e foco em Desenvolvimento, mas é temporário, presencial em Vitória e pontua experiência — não dá estabilidade.",
+        "sources": [
+          "https://www.pciconcursos.com.br/noticias/tce-es-abre-processo-seletivo-com-vagas-na-area-de-tecnologia",
+          "https://folha.qconcursos.com/n/tribunal-de-contas-do-estado-do-espirito-santo-abre-concurso-com-16-vagas-para-tecnico-de-nivel-superior",
+          "https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026"
+        ]
+      }
+    }
+  ]
 }
