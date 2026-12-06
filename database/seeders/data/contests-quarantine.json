@@ -2,7 +2,7 @@
   "_meta": {
     "collected_between": "2026-12-06/2026-12-06",
     "origin": "weekly-sweep",
-    "note": "Quarentena (docs/01-modelo-de-dados.md → \"Quarentena\"): concursos novos achados pela rodada semanal agendada. O ContestSeeder cria cada um com quarantined_at; ele só vai pra mesa quando o Emanuel aprova na tela /quarantine (ou descarta, e vai pro arquivo). Mesmo schema do contests-seed.json, mais o bloco quarantine {found_at, why_selected, fit (alto/médio/baixo), fit_reason, sources[]}. Curadoria (enrollment_status, pinned_slot, dismissed_reason) é ignorada aqui. Depois de aprovado, a rodada pode mover o item para o contests-seed.json. Rodada semanal de 06/12/2026: primeira rodada com quarentena; entram Cofen (Analista de Sistemas/TIC, DF), DPDF (Desenvolvimento de Sistemas, DF), DPE-PB (Desenvolvimento/Segurança, João Pessoa), Confef (Analista de Sistemas, DF) e TCE-ES (seleção temporária, Desenvolvedor C#, Vitória). Fora por critério: prefeituras pequenas, cargos de professor, IFs fora do Nordeste, SP/RJ (Coren-SP, SP-Águas, CETESB, Italva), Banestes (inscrições até 11/12) e ABDI (inscrições encerradas em 10/11). Ajuste de 06/12/2026, a pedido do Emanuel: a régua de salário é a meta de R$ 4.200 (dobrar o salário atual); DPE-PB subiu para fit alto e Confef para médio. Ajuste 2 de 06/12/2026, a pedido do Emanuel: fit pesa salário contra o custo de vida do local (salário que vai todo para contas não serve); DPE-PB voltou para médio."
+    "note": "Quarentena (docs/01-modelo-de-dados.md → \"Quarentena\"): concursos novos achados pela rodada semanal agendada. O ContestSeeder cria cada um com quarantined_at; ele só vai pra mesa quando o Emanuel aprova na tela /quarantine (ou descarta, e vai pro arquivo). Mesmo schema do contests-seed.json, mais o bloco quarantine {found_at, why_selected, fit (alto/médio/baixo), fit_reason, sources[]}. Curadoria (enrollment_status, pinned_slot, dismissed_reason) é ignorada aqui. Depois de aprovado, a rodada pode mover o item para o contests-seed.json. Rodada semanal de 06/12/2026: primeira rodada com quarentena; entram Cofen (Analista de Sistemas/TIC, DF), DPDF (Desenvolvimento de Sistemas, DF), DPE-PB (Desenvolvimento/Segurança, João Pessoa), Confef (Analista de Sistemas, DF) e TCE-ES (seleção temporária, Desenvolvedor C#, Vitória). Fora por critério: prefeituras pequenas, cargos de professor, IFs fora do Nordeste, SP/RJ (Coren-SP, SP-Águas, CETESB, Italva), Banestes (inscrições até 11/12) e ABDI (inscrições encerradas em 10/11). Ajuste de 06/12/2026, a pedido do Emanuel: a régua de salário é a meta de R$ 4.200 (dobrar o salário atual); DPE-PB subiu para fit alto e Confef para médio. Ajuste 2 de 06/12/2026, a pedido do Emanuel: fit pesa salário contra o custo de vida do local (salário que vai todo para contas não serve); DPE-PB voltou para médio. Ajuste 3 de 06/12/2026, a pedido do Emanuel: capitais com praia e cidades com núcleo da UDV têm prioridade no fit; DPE-PB voltou para alto."
   },
   "contests": [
     {
@@ -56,11 +56,12 @@
         "found_at": "2026-12-06",
         "why_selected": "Analista de Sistemas / Analista de TI e Comunicação no Cofen (Quadrix), R$ 18.950,52, Brasília/DF, inscrições até 11/01/2027.",
         "fit": "alto",
-        "fit_reason": "R$ 18,9 mil cobre com folga o custo de Brasília e sobra para guardar; contra: CLT e poucas vagas (TIC 1, Sistemas só CR).",
+        "fit_reason": "R$ 18,9 mil cobre Brasília com folga; DF tem a Sede Geral da UDV; contra: sem praia, CLT e poucas vagas (TIC 1, Sistemas só CR).",
         "sources": [
           "https://www.pciconcursos.com.br/noticias/cofen-df-abre-concurso-publico-com-salarios-de-18950-para-diversos-cargos-de-nivel-superior",
           "https://www.cofen.gov.br/edital-no-1-2026-concurso-publico-para-provimento-de-vagas-e-formacao-de-cadastro-dereserva-para-cargos-de-nivel-superior/",
-          "https://www.direcaoconcursos.com.br/noticias/edital-concurso-cofen-publicado-2026"
+          "https://www.direcaoconcursos.com.br/noticias/edital-concurso-cofen-publicado-2026",
+          "https://udv.org.br/en/organization/sede-geral/"
         ]
       }
     },
@@ -117,11 +118,12 @@
         "found_at": "2026-12-06",
         "why_selected": "Analista de Apoio – Informática: Desenvolvimento de Sistemas na DPDF (Instituto ACCESS), R$ 11.514,95 + auxílio, Brasília/DF, inscrições até 07/01/2027.",
         "fit": "alto",
-        "fit_reason": "Cargo exato de Desenvolvimento; ~R$ 13,2 mil cobre o custo alto de Brasília com sobra; prova em 21/02 não colide com TJPB.",
+        "fit_reason": "Cargo exato de Desenvolvimento; ~R$ 13,2 mil cobre Brasília com sobra; DF tem a Sede Geral da UDV; contra: sem praia.",
         "sources": [
           "https://www.pciconcursos.com.br/noticias/defensoria-publica-do-distrito-federal-df-abre-concurso-com-iniciais-que-superam-11-mil",
           "https://www.direcaoconcursos.com.br/noticias/edital-concurso-dpdf-publicado",
-          "https://cdn.direcaoconcursos.com.br/uploads/2026/10/DPDF-out.pdf"
+          "https://cdn.direcaoconcursos.com.br/uploads/2026/10/DPDF-out.pdf",
+          "https://udv.org.br/en/organization/sede-geral/"
         ]
       }
     },
@@ -174,12 +176,13 @@
       "quarantine": {
         "found_at": "2026-12-06",
         "why_selected": "Analista da Defensoria – Desenvolvimento de Sistemas / Segurança da Informação na DPE-PB (FCC), R$ 5.197,50, João Pessoa/PB, inscrições reabertas até 04/01/2027.",
-        "fit": "médio",
-        "fit_reason": "João Pessoa é perto de Maceió e de custo de vida menor, mas ~R$ 5,2 mil brutos deixam pouca sobra depois de aluguel e contas; 1 vaga.",
+        "fit": "alto",
+        "fit_reason": "Capital com praia, perto de Maceió, com núcleo da UDV (Conselheiro Salomão Gabriel); custo de vida menor, mas R$ 5,2 mil deixam sobra curta; 1 vaga.",
         "sources": [
           "https://www.pciconcursos.com.br/noticias/dpe-pb-abre-concurso-publico-com-salarios-de-ate-5197",
           "https://www.direcaoconcursos.com.br/noticias/concurso-dpe-pb-inscricoes-reabertas",
-          "https://cdn.direcaoconcursos.com.br/uploads/2026/11/dpepb126_edital_4_de_retificacao_27_11_2026.pdf"
+          "https://cdn.direcaoconcursos.com.br/uploads/2026/11/dpepb126_edital_4_de_retificacao_27_11_2026.pdf",
+          "https://udv.org.br/en/blog-en/the-udv-in-brazil-north-to-south-east-to-west/"
         ]
       }
     },
@@ -235,10 +238,11 @@
         "found_at": "2026-12-06",
         "why_selected": "Analista de Sistemas no Confef (Quadrix, a confirmar), até R$ 9.350, Brasília/DF, inscrições até 11/01/2027.",
         "fit": "médio",
-        "fit_reason": "DF aceitável, mas até R$ 9,35 mil brutos (CLT, valor exato não confirmado) apertam diante do custo de Brasília; 1 vaga.",
+        "fit_reason": "DF tem a Sede Geral da UDV, mas até R$ 9,35 mil brutos (CLT, valor exato não confirmado) apertam diante do custo de Brasília; sem praia; 1 vaga.",
         "sources": [
           "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
-          "https://folha.qconcursos.com/n/concurso-confef-2026-banca-definida"
+          "https://folha.qconcursos.com/n/concurso-confef-2026-banca-definida",
+          "https://udv.org.br/en/organization/sede-geral/"
         ]
       }
     },
@@ -292,11 +296,12 @@
         "found_at": "2026-12-06",
         "why_selected": "Técnico de Nível Superior – Desenvolvedor C# Full Stack no TCE-ES (seleção simplificada), R$ 17.645,21 + auxílios, Vitória/ES, inscrições até 18/12/2026.",
         "fit": "baixo",
-        "fit_reason": "R$ 17,6 mil cobre bem o custo de Vitória, mas é temporário, presencial e pontua experiência — não dá estabilidade.",
+        "fit_reason": "Vitória é capital com praia e R$ 17,6 mil cobrem bem o custo; UDV tem núcleos em todos os estados (em Vitória não confirmado); mas é temporário e sem estabilidade.",
         "sources": [
           "https://www.pciconcursos.com.br/noticias/tce-es-abre-processo-seletivo-com-vagas-na-area-de-tecnologia",
           "https://folha.qconcursos.com/n/tribunal-de-contas-do-estado-do-espirito-santo-abre-concurso-com-16-vagas-para-tecnico-de-nivel-superior",
-          "https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026"
+          "https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026",
+          "https://udv.org.br/en/blog-en/the-udv-in-brazil-north-to-south-east-to-west/"
         ]
       }
     }
