@@ -2,7 +2,7 @@
   "_meta": {
     "collected_between": "2026-12-06/2026-12-06",
     "origin": "weekly-sweep",
-    "note": "Quarentena (docs/01-modelo-de-dados.md → \"Quarentena\"): concursos novos achados pela rodada semanal agendada. O ContestSeeder cria cada um com quarantined_at; ele só vai pra mesa quando o Emanuel aprova na tela /quarantine (ou descarta, e vai pro arquivo). Mesmo schema do contests-seed.json, mais o bloco quarantine {found_at, why_selected, fit (alto/médio/baixo), fit_reason, sources[]}. Curadoria (enrollment_status, pinned_slot, dismissed_reason) é ignorada aqui. Depois de aprovado, a rodada pode mover o item para o contests-seed.json. Rodada semanal de 06/12/2026: primeira rodada com quarentena; entram Cofen (Analista de Sistemas/TIC, DF), DPDF (Desenvolvimento de Sistemas, DF), DPE-PB (Desenvolvimento/Segurança, João Pessoa), Confef (Analista de Sistemas, DF) e TCE-ES (seleção temporária, Desenvolvedor C#, Vitória). Fora por critério: prefeituras pequenas, cargos de professor, IFs fora do Nordeste, SP/RJ (Coren-SP, SP-Águas, CETESB, Italva), Banestes (inscrições até 11/12) e ABDI (inscrições encerradas em 10/11)."
+    "note": "Quarentena (docs/01-modelo-de-dados.md → \"Quarentena\"): concursos novos achados pela rodada semanal agendada. O ContestSeeder cria cada um com quarantined_at; ele só vai pra mesa quando o Emanuel aprova na tela /quarantine (ou descarta, e vai pro arquivo). Mesmo schema do contests-seed.json, mais o bloco quarantine {found_at, why_selected, fit (alto/médio/baixo), fit_reason, sources[]}. Curadoria (enrollment_status, pinned_slot, dismissed_reason) é ignorada aqui. Depois de aprovado, a rodada pode mover o item para o contests-seed.json. Rodada semanal de 06/12/2026: primeira rodada com quarentena; entram Cofen (Analista de Sistemas/TIC, DF), DPDF (Desenvolvimento de Sistemas, DF), DPE-PB (Desenvolvimento/Segurança, João Pessoa), Confef (Analista de Sistemas, DF) e TCE-ES (seleção temporária, Desenvolvedor C#, Vitória). Fora por critério: prefeituras pequenas, cargos de professor, IFs fora do Nordeste, SP/RJ (Coren-SP, SP-Águas, CETESB, Italva), Banestes (inscrições até 11/12) e ABDI (inscrições encerradas em 10/11). Ajuste de 06/12/2026, a pedido do Emanuel: a régua de salário é a meta de R$ 4.200 (dobrar o salário atual); DPE-PB subiu para fit alto e Confef para médio."
   },
   "contests": [
     {
@@ -174,8 +174,8 @@
       "quarantine": {
         "found_at": "2026-12-06",
         "why_selected": "Analista da Defensoria – Desenvolvimento de Sistemas / Segurança da Informação na DPE-PB (FCC), R$ 5.197,50, João Pessoa/PB, inscrições reabertas até 04/01/2027.",
-        "fit": "médio",
-        "fit_reason": "João Pessoa é capital litorânea perto de Maceió e o cargo é de Desenvolvimento, mas o salário é o mais baixo do radar e há 1 vaga.",
+        "fit": "alto",
+        "fit_reason": "Passa a meta de R$ 4.200 (dobrar o salário), cargo de Desenvolvimento e João Pessoa, capital litorânea perto de Maceió; contra: 1 vaga.",
         "sources": [
           "https://www.pciconcursos.com.br/noticias/dpe-pb-abre-concurso-publico-com-salarios-de-ate-5197",
           "https://www.direcaoconcursos.com.br/noticias/concurso-dpe-pb-inscricoes-reabertas",
@@ -234,8 +234,8 @@
       "quarantine": {
         "found_at": "2026-12-06",
         "why_selected": "Analista de Sistemas no Confef (Quadrix, a confirmar), até R$ 9.350, Brasília/DF, inscrições até 11/01/2027.",
-        "fit": "baixo",
-        "fit_reason": "DF é aceitável, mas CLT, salário de até R$ 9,35 mil e 1 vaga; fica abaixo do TJPB no custo-benefício.",
+        "fit": "médio",
+        "fit_reason": "Até R$ 9,35 mil passa a meta de R$ 4.200 e o DF é aceitável; contra: CLT, salário exato não confirmado e 1 vaga.",
         "sources": [
           "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
           "https://folha.qconcursos.com/n/concurso-confef-2026-banca-definida"
