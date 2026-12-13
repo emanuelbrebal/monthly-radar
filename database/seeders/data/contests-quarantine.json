@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "collected_between": "2026-12-06/2026-12-06",
+    "collected_between": "2026-12-06/2026-12-13",
     "origin": "weekly-sweep",
-    "note": "Quarentena (docs/01-modelo-de-dados.md → \"Quarentena\"): concursos novos achados pela rodada semanal agendada. O ContestSeeder cria cada um com quarantined_at; ele só vai pra mesa quando o Emanuel aprova na tela /quarantine (ou descarta, e vai pro arquivo). Mesmo schema do contests-seed.json, mais o bloco quarantine {found_at, why_selected, fit (alto/médio/baixo), fit_reason, sources[]}. Curadoria (enrollment_status, pinned_slot, dismissed_reason) é ignorada aqui. Depois de aprovado, a rodada pode mover o item para o contests-seed.json. Rodada semanal de 06/12/2026: primeira rodada com quarentena; entram Cofen (Analista de Sistemas/TIC, DF), DPDF (Desenvolvimento de Sistemas, DF), DPE-PB (Desenvolvimento/Segurança, João Pessoa), Confef (Analista de Sistemas, DF) e TCE-ES (seleção temporária, Desenvolvedor C#, Vitória). Fora por critério: prefeituras pequenas, cargos de professor, IFs fora do Nordeste, SP/RJ (Coren-SP, SP-Águas, CETESB, Italva), Banestes (inscrições até 11/12) e ABDI (inscrições encerradas em 10/11). Ajuste de 06/12/2026, a pedido do Emanuel: a régua de salário é a meta de R$ 4.200 (dobrar o salário atual); DPE-PB subiu para fit alto e Confef para médio. Ajuste 2 de 06/12/2026, a pedido do Emanuel: fit pesa salário contra o custo de vida do local (salário que vai todo para contas não serve); DPE-PB voltou para médio. Ajuste 3 de 06/12/2026, a pedido do Emanuel: capitais com praia e cidades com núcleo da UDV têm prioridade no fit; DPE-PB voltou para alto."
+    "note": "Quarentena (docs/01-modelo-de-dados.md → \"Quarentena\"): concursos novos achados pela rodada semanal agendada. O ContestSeeder cria cada um com quarantined_at; ele só vai pra mesa quando o Emanuel aprova na tela /quarantine (ou descarta, e vai pro arquivo). Mesmo schema do contests-seed.json, mais o bloco quarantine {found_at, why_selected, fit (alto/médio/baixo), fit_reason, sources[]}. Curadoria (enrollment_status, pinned_slot, dismissed_reason) é ignorada aqui. Depois de aprovado, a rodada pode mover o item para o contests-seed.json. Rodada semanal de 06/12/2026: primeira rodada com quarentena; entram Cofen (Analista de Sistemas/TIC, DF), DPDF (Desenvolvimento de Sistemas, DF), DPE-PB (Desenvolvimento/Segurança, João Pessoa), Confef (Analista de Sistemas, DF) e TCE-ES (seleção temporária, Desenvolvedor C#, Vitória). Fora por critério: prefeituras pequenas, cargos de professor, IFs fora do Nordeste, SP/RJ (Coren-SP, SP-Águas, CETESB, Italva), Banestes (inscrições até 11/12) e ABDI (inscrições encerradas em 10/11). Ajuste de 06/12/2026, a pedido do Emanuel: a régua de salário é a meta de R$ 4.200 (dobrar o salário atual); DPE-PB subiu para fit alto e Confef para médio. Ajuste 2 de 06/12/2026, a pedido do Emanuel: fit pesa salário contra o custo de vida do local (salário que vai todo para contas não serve); DPE-PB voltou para médio. Ajuste 3 de 06/12/2026, a pedido do Emanuel: capitais com praia e cidades com núcleo da UDV têm prioridade no fit; DPE-PB voltou para alto. Rodada semanal de 13/12/2026: entram CRC-PE (Analista de TI, Recife, só cadastro de reserva, fit médio), SCGÁS (Analista de Sistemas e Software, Florianópolis, fit médio), DPE-AM (TI/Segurança, Manaus, só cadastro de reserva, fit baixo) e Câmara de Petrolina (Analista Legislativo – TI, fit baixo). Os 5 itens de 06/12 foram reconferidos no PCI Concursos, sem mudança de datas. Fora por critério: IFs fora do Nordeste (IF Sudeste MG, IFG, IFFar, IFSP), SP/RJ (Guarulhos, Coren-SP, Osasco, Italva), prefeituras pequenas, cargos de professor, CRF-MG (BH), SMS Cuiabá (cadastro temporário até 17/12) e IPAM Porto Velho (inscrições até 16/12)."
   },
   "contests": [
     {
@@ -35,7 +35,7 @@
       "exam_city": "Brasília",
       "edital_url": "https://www.cofen.gov.br/edital-no-1-2026-concurso-publico-para-provimento-de-vagas-e-formacao-de-cadastro-dereserva-para-cargos-de-nivel-superior/",
       "registration_url": null,
-      "source_checked_at": "2026-12-06",
+      "source_checked_at": "2026-12-13",
       "confidence": "medium",
       "source_url": "https://www.pciconcursos.com.br/noticias/cofen-df-abre-concurso-publico-com-salarios-de-18950-para-diversos-cargos-de-nivel-superior",
       "summary": [
@@ -97,7 +97,7 @@
       "exam_city": "Brasília",
       "edital_url": "https://cdn.direcaoconcursos.com.br/uploads/2026/10/DPDF-out.pdf",
       "registration_url": null,
-      "source_checked_at": "2026-12-06",
+      "source_checked_at": "2026-12-13",
       "confidence": "medium",
       "source_url": "https://www.direcaoconcursos.com.br/noticias/edital-concurso-dpdf-publicado",
       "summary": [
@@ -158,7 +158,7 @@
       "essay_exam_date": "2027-02-28",
       "edital_url": "https://www.concursosfcc.com.br/concursos/dpepb126/index.html",
       "registration_url": "https://www.concursosfcc.com.br/concursos/dpepb126/index.html",
-      "source_checked_at": "2026-12-06",
+      "source_checked_at": "2026-12-13",
       "confidence": "medium",
       "source_url": "https://www.direcaoconcursos.com.br/noticias/concurso-dpe-pb-inscricoes-reabertas",
       "summary": [
@@ -216,7 +216,7 @@
       "exam_city": "Brasília",
       "edital_url": "https://arquivos.qconcursos.com/f/edital-concurso-confef-2026.pdf",
       "registration_url": null,
-      "source_checked_at": "2026-12-06",
+      "source_checked_at": "2026-12-13",
       "confidence": "low",
       "source_url": "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
       "summary": [
@@ -275,7 +275,7 @@
       "nationwide": false,
       "edital_url": null,
       "registration_url": "https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026",
-      "source_checked_at": "2026-12-06",
+      "source_checked_at": "2026-12-13",
       "confidence": "medium",
       "source_url": "https://folha.qconcursos.com/n/tribunal-de-contas-do-estado-do-espirito-santo-abre-concurso-com-16-vagas-para-tecnico-de-nivel-superior",
       "summary": [
@@ -302,6 +302,246 @@
           "https://folha.qconcursos.com/n/tribunal-de-contas-do-estado-do-espirito-santo-abre-concurso-com-16-vagas-para-tecnico-de-nivel-superior",
           "https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026",
           "https://udv.org.br/en/blog-en/the-udv-in-brazil-north-to-south-east-to-west/"
+        ]
+      }
+    },
+    {
+      "areas": ["development", "infrastructure", "support"],
+      "board": "Instituto Quadrix",
+      "confidence": "medium",
+      "divergences": [],
+      "edital_url": "https://jcconcursos.com.br/media/uploads/anexos/concurso-crc-pe-edital-1-2026.pdf",
+      "education_level": "superior",
+      "exam_city": "Recife",
+      "exam_date": "2027-04-04",
+      "extra_events": [
+        { "type": "registration_end", "date": "2027-01-19", "label": "fim das inscrições (23h)" },
+        { "type": "fee_deadline", "date": "2027-01-20", "label": "último dia para pagar o boleto" },
+        { "type": "other", "date": "2027-03-30", "label": "divulgação dos locais de prova" }
+      ],
+      "fee_cents": 7500,
+      "gaps": [
+        "Edital visto só por agregador (cópia no JC Concursos); PDF não aberto nesta rodada.",
+        "Peso de TI no conteúdo e se há discursiva."
+      ],
+      "immediate_vacancies": 0,
+      "is_it_role": true,
+      "it_vacancies": 0,
+      "locations": ["Recife"],
+      "nationwide": false,
+      "organ": "Conselho Regional de Contabilidade de Pernambuco",
+      "organ_acronym": "CRC-PE",
+      "regime": "clt",
+      "registration_end": "2027-01-19",
+      "registration_start": "2026-12-08",
+      "registration_url": "https://www.quadrix.org.br",
+      "salary_max_cents": null,
+      "salary_min_cents": 490839,
+      "salary_note": "R$ 4.908,39 + vale-refeição/alimentação de R$ 42 por dia útil, plano de saúde e vale-transporte; 40 h semanais.",
+      "slug": "crc-pe-analista-ti-2026",
+      "source_checked_at": "2026-12-13",
+      "source_url": "https://www.direcaoconcursos.com.br/noticias/edital-concurso-crc-pe-publicado",
+      "sphere": "federal",
+      "states": ["PE"],
+      "status": "registration_open",
+      "summary": [
+        "Edital nº 1/2026 (Instituto Quadrix): Analista de TI só com cadastro de reserva (40), CLT, 40 h, lotação em Recife.",
+        "Inscrições de 08/12/2026 a 19/01/2027 em quadrix.org.br, taxa de R$ 75 (boleto até 20/01/2027).",
+        "Prova objetiva em 04/04/2027, de manhã, em Recife; locais divulgados em 30/03/2027. Exige graduação em TI."
+      ],
+      "tier": "entrada",
+      "tier_note": "Conselho profissional, CLT, só cadastro de reserva.",
+      "title": "CRC-PE — Analista de Tecnologia da Informação",
+      "year": 2026,
+      "reserve_vacancies": 40,
+      "quarantine": {
+        "found_at": "2026-12-13",
+        "why_selected": "Analista de TI no CRC-PE (Quadrix), R$ 4.908,39 + VR/VA e plano de saúde, CLT, Recife/PE; inscrições até 19/01/2027.",
+        "fit": "médio",
+        "fit_reason": "Capital com praia a ~260 km de Maceió; o salário passa pouco da meta e aperta com o custo de Recife; núcleo da UDV não confirmado; só cadastro de reserva.",
+        "sources": [
+          "https://www.pciconcursos.com.br/noticias/crc-pe-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior-em-recife",
+          "https://www.direcaoconcursos.com.br/noticias/edital-concurso-crc-pe-publicado",
+          "https://jcconcursos.com.br/media/uploads/anexos/concurso-crc-pe-edital-1-2026.pdf"
+        ]
+      }
+    },
+    {
+      "areas": ["development", "data", "it_governance"],
+      "board": "IESES",
+      "confidence": "medium",
+      "divergences": [],
+      "edital_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/11180646/Edital-SCGas-2026.pdf",
+      "education_level": "superior",
+      "exam_city": "Florianópolis",
+      "exam_date": "2027-02-14",
+      "extra_events": [
+        { "type": "registration_start", "date": "2026-12-14", "label": "início das inscrições" },
+        { "type": "other", "date": "2026-12-18", "label": "fim do pedido de isenção" },
+        { "type": "registration_end", "date": "2027-01-15", "label": "fim das inscrições e do pagamento" }
+      ],
+      "fee_cents": 11500,
+      "gaps": [
+        "Regime (estatal: CLT presumido, não confirmado).",
+        "URL de inscrição da IESES não registrada; edital visto em cópia do Gran Cursos."
+      ],
+      "immediate_vacancies": 1,
+      "is_it_role": true,
+      "it_vacancies": 1,
+      "locations": ["Florianópolis"],
+      "nationwide": false,
+      "organ": "Companhia de Gás de Santa Catarina",
+      "organ_acronym": "SCGÁS",
+      "regime": "unknown",
+      "registration_end": "2027-01-15",
+      "registration_start": "2026-12-14",
+      "registration_url": null,
+      "salary_max_cents": null,
+      "salary_min_cents": 1025651,
+      "salary_note": "R$ 10.256,51 + vale-alimentação de R$ 1.809,30/mês, assistência médica e odontológica, previdência complementar e PLR; 40 h semanais.",
+      "slug": "scgas-analista-sistemas-2026",
+      "source_checked_at": "2026-12-13",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-scgas-edital-publicado-2-2026/",
+      "sphere": "estadual",
+      "states": ["SC"],
+      "status": "published",
+      "summary": [
+        "Edital da SCGÁS (IESES): 1 vaga de Analista de Sistemas e Software, R$ 10.256,51 + VA de R$ 1.809,30.",
+        "Inscrições de 14/12/2026 a 15/01/2027 no site \"SCGÁS 2027 – IESES\", taxa de R$ 115; isenção até 18/12/2026.",
+        "Só prova objetiva, em 14/02/2027 (30 de conhecimentos gerais + 20 específicas: banco de dados, BI, Oracle, ERP, web/mobile, governança de TI), em Florianópolis.",
+        "Lotação inicial em Florianópolis, mas pode ser qualquer município da área de concessão; exige CNH B."
+      ],
+      "tier": "intermediario",
+      "tier_note": "Estatal estadual que paga bem, com 1 vaga só.",
+      "title": "SCGÁS — Analista de Sistemas e Software",
+      "year": 2027,
+      "quarantine": {
+        "found_at": "2026-12-13",
+        "why_selected": "Analista de Sistemas e Software na SCGÁS (IESES), R$ 10.256,51 + VA de R$ 1,8 mil, Florianópolis/SC, 1 vaga; inscrições de 14/12 a 15/01/2027.",
+        "fit": "médio",
+        "fit_reason": "Capital com praia e salário com sobra mesmo com o custo alto de Florianópolis, mas longe de Maceió; núcleo da UDV não confirmado; 1 vaga.",
+        "sources": [
+          "https://www.pciconcursos.com.br/noticias/scgas-sc-abre-concurso-publico-com-salarios-de-ate-10-2-mil-em-florianopolis",
+          "https://blog.grancursosonline.com.br/concurso-scgas-edital-publicado-2-2026/",
+          "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/11180646/Edital-SCGas-2026.pdf"
+        ]
+      }
+    },
+    {
+      "areas": ["security", "infrastructure", "support"],
+      "board": "FCC",
+      "confidence": "medium",
+      "divergences": [],
+      "edital_url": null,
+      "education_level": "superior",
+      "exam_city": "Manaus",
+      "exam_date": "2027-03-07",
+      "extra_events": [
+        { "type": "registration_end", "date": "2027-01-04", "label": "fim das inscrições" }
+      ],
+      "fee_cents": 12500,
+      "gaps": [
+        "Regime não informado.",
+        "Prazo de isenção conflitante na notícia (até 04/12?).",
+        "URL do edital na FCC não registrada."
+      ],
+      "immediate_vacancies": 0,
+      "is_it_role": true,
+      "it_vacancies": 0,
+      "locations": ["Manaus"],
+      "nationwide": false,
+      "organ": "Defensoria Pública do Estado do Amazonas",
+      "organ_acronym": "DPE-AM",
+      "regime": "unknown",
+      "registration_end": "2027-01-04",
+      "registration_start": "2026-11-30",
+      "registration_url": null,
+      "salary_max_cents": null,
+      "salary_min_cents": 643059,
+      "salary_note": "Inicial de R$ 6.430,59 para Analista em Gestão Especializado em TI.",
+      "slug": "dpe-am-analista-ti-2026",
+      "source_checked_at": "2026-12-13",
+      "source_url": "https://folha.qconcursos.com/n/concurso-dpe-am-edital-2026",
+      "sphere": "estadual",
+      "states": ["AM"],
+      "status": "registration_open",
+      "summary": [
+        "Edital da DPE-AM (FCC), área de Apoio: Analista em Gestão Especializado em TI só com cadastro de reserva em Segurança da Informação, Infraestrutura e Service Desk.",
+        "Inscrições de 30/11/2026 a 04/01/2027 no site da FCC, taxa de R$ 125.",
+        "Prova objetiva (60 questões) em 07/03/2027, à tarde; lotação na capital (Manaus)."
+      ],
+      "tier": "entrada",
+      "tier_note": "Estadual de R$ 6,4 mil, FCC, só cadastro de reserva em TI.",
+      "title": "DPE-AM — Analista em Gestão Especializado em TI (Segurança da Informação / Infraestrutura / Service Desk)",
+      "year": 2026,
+      "quarantine": {
+        "found_at": "2026-12-13",
+        "why_selected": "Analista em Gestão Especializado em TI – Segurança da Informação na DPE-AM (FCC), R$ 6.430,59, Manaus/AM, só cadastro de reserva; inscrições até 04/01/2027.",
+        "fit": "baixo",
+        "fit_reason": "Manaus não tem praia e fica longe de Maceió; R$ 6,4 mil deixam alguma sobra frente ao custo local; tem UDV (Núcleo Caupuri, o primeiro da UDV); só cadastro de reserva.",
+        "sources": [
+          "https://www.pciconcursos.com.br/noticias/dpe-am-abre-concurso-publico-com-salarios-de-ate-8006",
+          "https://folha.qconcursos.com/n/concurso-dpe-am-edital-2026",
+          "https://udv.org.br/en/blog-en/em-manaus-o-primeiro-nucleo-da-udv/"
+        ]
+      }
+    },
+    {
+      "areas": ["all"],
+      "board": "Idecan",
+      "confidence": "medium",
+      "divergences": [],
+      "edital_url": null,
+      "education_level": "superior",
+      "exam_city": "Petrolina",
+      "exam_date": "2027-02-28",
+      "extra_events": [
+        { "type": "registration_end", "date": "2027-01-11", "label": "fim das inscrições (prorrogado)" },
+        { "type": "fee_deadline", "date": "2027-01-12", "label": "último dia para pagar a taxa" },
+        { "type": "other", "date": "2027-02-19", "label": "divulgação dos locais de prova" }
+      ],
+      "fee_cents": 14000,
+      "gaps": ["Edital (PDF) não aberto; dados de agregadores."],
+      "immediate_vacancies": 1,
+      "is_it_role": true,
+      "it_vacancies": 1,
+      "locations": ["Petrolina"],
+      "nationwide": false,
+      "organ": "Câmara Municipal de Petrolina",
+      "organ_acronym": "Câmara de Petrolina",
+      "regime": "statutory",
+      "registration_end": "2027-01-11",
+      "registration_start": "2026-12-08",
+      "registration_url": null,
+      "salary_max_cents": null,
+      "salary_min_cents": 455394,
+      "salary_note": "R$ 4.553,94, 30 h semanais.",
+      "slug": "camara-petrolina-analista-ti-2026",
+      "source_checked_at": "2026-12-13",
+      "source_url": "https://fdr.com.br/concursos/camara-de-petrolina-2026/",
+      "sphere": "municipal",
+      "states": ["PE"],
+      "status": "registration_open",
+      "summary": [
+        "Edital da Câmara de Petrolina (Idecan): Analista Legislativo – TI com 1 vaga + 3 de cadastro de reserva, R$ 4.553,94, 30 h, estatutário.",
+        "Inscrições reabertas e prorrogadas: de 08/12/2026 a 11/01/2027 no site do Idecan, taxa de R$ 140 (pagamento até 12/01/2027).",
+        "Prova objetiva em 28/02/2027 (locais em 19/02), com avaliação de títulos para o nível superior."
+      ],
+      "tier": "entrada",
+      "tier_note": "Câmara municipal do interior, 1 vaga.",
+      "title": "Câmara de Petrolina — Analista Legislativo, Tecnologia da Informação",
+      "year": 2026,
+      "reserve_vacancies": 3,
+      "quarantine": {
+        "found_at": "2026-12-13",
+        "why_selected": "Analista Legislativo – TI na Câmara de Petrolina (Idecan), R$ 4.553,94, 30 h, Petrolina/PE, 1 vaga; inscrições até 11/01/2027.",
+        "fit": "baixo",
+        "fit_reason": "Interior sem praia, longe de Maceió por estrada; o salário fica na meta, mas cobre o custo baixo com alguma sobra; núcleo da UDV não confirmado; 1 vaga.",
+        "sources": [
+          "https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-com-17-vagas-e-salarios-de-ate-8561",
+          "https://fdr.com.br/concursos/camara-de-petrolina-2026/",
+          "https://www.acheconcursos.com.br/concursos-pernambuco/concurso-camara-de-petrolina-pe-2026-edital-publicado-com-vagas-de-ate-r-8-5-mil-94474",
+          "https://portaldeprefeitura.com.br/oportunidades/concurso-camara-petrolina-prorroga-inscricoes-saiba-como-e-ate-quando/637016/"
         ]
       }
     }

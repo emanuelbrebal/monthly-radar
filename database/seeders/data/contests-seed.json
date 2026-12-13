@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "collected_between": "2026-07-20/2026-12-06",
+    "collected_between": "2026-07-20/2026-12-13",
     "origin": "seed",
-    "note": "Dados levantados em conversas de pesquisa no Claude. Verificar com a primeira varredura da área 'all'. Valores em centavos, datas em AAAA-MM-DD (America/Maceio). states/nationwide: só UFs citadas nas pesquisas; vazio = local a definir. Rodada de 17/09/2026 trouxe campos de curadoria manual novos (ver docs/01-modelo-de-dados.md → \"Campos de curadoria manual\") e mais concursos mapeados — enrollment_status/pinned_slot/dismissed_reason dos concursos já semeados antes NÃO foram tocados por essa rodada (são seus, não meus); só os fatos (dinheiro, datas, vagas, notas) foram atualizados quando a pesquisa nova tinha algo mais preciso. Rodada de 13/10/2026: foco reduzido a CGU, ANPD, BACEN e TJPB (o resto saiu da maleta, sem descarte); CGU atualizada com o edital publicado em 09/10; TJPB incluído; Dataprev com prova feita. Rodada de 14/10/2026: todo concurso ganhou tier (elite/alto/intermediario/entrada) + tier_note — régua: salário e tipo de órgão indicam o nível de quem disputa; número de vagas diz se é disputa ou loteria. Rodada de 15/10/2026: IBRAM-DF (autorizado no mesmo dia) + varredura manual — TCE-GO (inscrições abertas), Sefaz-BA, STJ, CNU 3 e Caixa TI. Fora: TJ-AL (sem cargo de TI previsto), Alagoas Previdência (prova já feita em 27/09), ATI-PE (concurso já concluído), TJES (seleção simplificada, encerrada). Rodada de 17/10/2026: TJPB (minuta do edital, publicação esperada na semana seguinte), BACEN (cargo Auditor, R$ 18.033,52, banca ainda não anunciada), ANPD (meta de banca até 01/12) e Sefaz-BA (edital em novembro). Nenhum concurso novo de TI que valesse entrar; TJ-ES (TIC) só anunciado. Rodada de 19/10/2026: TJPB com edital publicado (DJe de 20/10) — inscrições 20/10 a 18/11, prova 24/01/2027, remuneração R$ 7.526,14 + auxílios; fonte oficial na página da FGV. Rodada de 18/11/2026: revisão dos 22 visíveis (subagents com busca web, fonte oficial > agregador). Destaques: CGU inscrições encerradas, prova 13/12; TJPB inscrições até 18/11; ANPD com Cebraspe escolhido; TJ-CE já teve prova (09/08); TRF3 com inscrições abertas até 23/11 (Vunesp); MPU sem edital novo antes de 2029; TRF5 travado até 12/2028. Rodada de 18/11/2026 (2): entram Rede SARAH (Analista de TI, Edital 13/2026) e SEAD-MA (STC, Auditor de TI, FCC); IFAL e UFAL viram esqueleto até sair edital TAE. Descartados pelo dono: MPU, TCE-SE, TJ-PE, TRF3. Rodada semanal de 06/12/2026: TJPB, TRF3, TCE-GO, SEMA-MT e Sefaz-AL com inscrições encerradas; Transpetro com prova feita (06/12); TJ-CE encerrado (resultado definitivo em 02/12); Rede SARAH com inscrições abertas até 17/12; BACEN com FGV contratada (18/11); ANPD com contrato do Cebraspe assinado (01/12); CGU com convocação (prova 13/12, locais a partir de 07/12); eventos novos em SEAD-MA, UFPE e Sefaz-AL; notas em MPU, BNB, CNU, Caixa, TJ-PE e Dataprev. Curadoria (enrollment_status, pinned_slot, dismissed_reason, personal_notes) intocada."
+    "note": "Dados levantados em conversas de pesquisa no Claude. Verificar com a primeira varredura da área 'all'. Valores em centavos, datas em AAAA-MM-DD (America/Maceio). states/nationwide: só UFs citadas nas pesquisas; vazio = local a definir. Rodada de 17/09/2026 trouxe campos de curadoria manual novos (ver docs/01-modelo-de-dados.md → \"Campos de curadoria manual\") e mais concursos mapeados — enrollment_status/pinned_slot/dismissed_reason dos concursos já semeados antes NÃO foram tocados por essa rodada (são seus, não meus); só os fatos (dinheiro, datas, vagas, notas) foram atualizados quando a pesquisa nova tinha algo mais preciso. Rodada de 13/10/2026: foco reduzido a CGU, ANPD, BACEN e TJPB (o resto saiu da maleta, sem descarte); CGU atualizada com o edital publicado em 09/10; TJPB incluído; Dataprev com prova feita. Rodada de 14/10/2026: todo concurso ganhou tier (elite/alto/intermediario/entrada) + tier_note — régua: salário e tipo de órgão indicam o nível de quem disputa; número de vagas diz se é disputa ou loteria. Rodada de 15/10/2026: IBRAM-DF (autorizado no mesmo dia) + varredura manual — TCE-GO (inscrições abertas), Sefaz-BA, STJ, CNU 3 e Caixa TI. Fora: TJ-AL (sem cargo de TI previsto), Alagoas Previdência (prova já feita em 27/09), ATI-PE (concurso já concluído), TJES (seleção simplificada, encerrada). Rodada de 17/10/2026: TJPB (minuta do edital, publicação esperada na semana seguinte), BACEN (cargo Auditor, R$ 18.033,52, banca ainda não anunciada), ANPD (meta de banca até 01/12) e Sefaz-BA (edital em novembro). Nenhum concurso novo de TI que valesse entrar; TJ-ES (TIC) só anunciado. Rodada de 19/10/2026: TJPB com edital publicado (DJe de 20/10) — inscrições 20/10 a 18/11, prova 24/01/2027, remuneração R$ 7.526,14 + auxílios; fonte oficial na página da FGV. Rodada de 18/11/2026: revisão dos 22 visíveis (subagents com busca web, fonte oficial > agregador). Destaques: CGU inscrições encerradas, prova 13/12; TJPB inscrições até 18/11; ANPD com Cebraspe escolhido; TJ-CE já teve prova (09/08); TRF3 com inscrições abertas até 23/11 (Vunesp); MPU sem edital novo antes de 2029; TRF5 travado até 12/2028. Rodada de 18/11/2026 (2): entram Rede SARAH (Analista de TI, Edital 13/2026) e SEAD-MA (STC, Auditor de TI, FCC); IFAL e UFAL viram esqueleto até sair edital TAE. Descartados pelo dono: MPU, TCE-SE, TJ-PE, TRF3. Rodada semanal de 06/12/2026: TJPB, TRF3, TCE-GO, SEMA-MT e Sefaz-AL com inscrições encerradas; Transpetro com prova feita (06/12); TJ-CE encerrado (resultado definitivo em 02/12); Rede SARAH com inscrições abertas até 17/12; BACEN com FGV contratada (18/11); ANPD com contrato do Cebraspe assinado (01/12); CGU com convocação (prova 13/12, locais a partir de 07/12); eventos novos em SEAD-MA, UFPE e Sefaz-AL; notas em MPU, BNB, CNU, Caixa, TJ-PE e Dataprev. Curadoria (enrollment_status, pinned_slot, dismissed_reason, personal_notes) intocada. Rodada semanal de 13/12/2026: CGU com prova aplicada em 13/12 (30.047 inscritos, 3.147 em Desenvolvimento) → exam_done; SEAD-MA suspenso pelo TCE-MA em 11/12 (inscrições de 14/12 não abrem); SEMA-MT, Detran-AL e IFPI → exam_done; BACEN e ANPD ainda sem edital (BACEN: prazo da portaria 03/01/2027, veto de 03/12 manteve Técnico de nível médio; ANPD: 18/12 é só cronograma preliminar); TJPB sem ato novo desde 04/12; notas em Sefaz-BA, BNB, IBRAM-DF e STJ. Curadoria (enrollment_status, pinned_slot, dismissed_reason, personal_notes) intocada."
   },
   "contests": [
     {
@@ -210,7 +210,7 @@
       "title": "SEMA-MT 2026 — Analista em Tecnologia da Informação",
       "board": "Cesgranrio",
       "areas": ["development", "infrastructure"],
-      "status": "registration_closed",
+      "status": "exam_done",
       "registration_start": "2026-09-17",
       "registration_end": "2026-10-14",
       "exam_date": "2026-12-13",
@@ -234,17 +234,18 @@
       "distance_from_home_km": 2900,
       "edital_url": "https://jcconcursos.com.br/media/uploads/anexos/concurso-sema-mt-edital-1-2026.pdf",
       "registration_url": null,
-      "source_checked_at": "2026-12-06",
+      "source_checked_at": "2026-12-13",
       "confidence": "medium",
       "enrollment_status": "interested",
       "dismissed_reason": null,
       "pinned_slot": null,
-      "source_url": "https://www.direcaoconcursos.com.br/noticias/concurso-sema-mt-inscricoes-terminam",
+      "source_url": "https://www.aprovaconcursos.com.br/noticias/concurso-sema-mt/",
       "personal_notes": "Somente cadastro de reserva. Mesma banca da Transpetro, então o estudo se aproveita. Lotação em Cuiabá ou em nove unidades do interior do Mato Grosso.",
       "summary": [
         "Inscrições encerradas (17/09 a 14/10/2026); prova objetiva em 13/12/2026, em Cuiabá (possivelmente também Várzea Grande).",
         "Só cadastro de reserva, sem vaga imediata.",
-        "Mesma banca da Transpetro, prova uma semana depois: o estudo se aproveita."
+        "Mesma banca da Transpetro, prova uma semana depois: o estudo se aproveita.",
+        "Provas objetiva e discursiva aplicadas em 13/12/2026; o resultado final está previsto para 27/03/2027."
       ],
       "divergences": [],
       "gaps": [
@@ -252,7 +253,8 @@
         "Datas de cartão de confirmação e gabarito."
       ],
       "extra_events": [
-        { "type": "exam", "date": "2026-12-13", "label": "prova objetiva (Cesgranrio)" }
+        { "type": "exam", "date": "2026-12-13", "label": "prova objetiva (Cesgranrio)" },
+        { "type": "result", "date": "2027-03-27", "label": "resultado final (previsão)" }
       ],
       "exam_city": "Cuiabá"
     },
@@ -389,12 +391,12 @@
       "nationwide": false,
       "edital_url": null,
       "registration_url": null,
-      "source_checked_at": "2026-12-06",
+      "source_checked_at": "2026-12-13",
       "confidence": "medium",
       "enrollment_status": "interested",
       "dismissed_reason": null,
       "pinned_slot": 2,
-      "source_url": "https://www.direcaoconcursos.com.br/noticias/concurso-anpd-contrato-cebraspe-assinado",
+      "source_url": "https://folha.qconcursos.com/n/concurso-anpd-2026-banca-contratada-e-previsao-edital",
       "personal_notes": "Lei 15.352/2026 criou 200 cargos; os outros 150 podem ser autorizados na validade.",
       "summary": [
         "Primeiro concurso da agência: 50 vagas de Especialista em Regulação de Proteção de Dados, autorizadas pela Portaria MGI nº 5.092.",
@@ -402,7 +404,8 @@
         "Termo de Referência projeta edital em 18/12/2026 e provas objetiva e discursiva em 18/04/2027 — datas preliminares.",
         "TI aparecia entre as áreas previstas, mas a divisão das 50 vagas por especialidade não foi divulgada.",
         "Lei 15.352/2026 criou 200 cargos; os outros 150 podem ser autorizados na validade.",
-        "Provas nas 27 capitais; lotação em Brasília. Vagas: 31 ampla concorrência, 13 negros, 3 PcD, 2 indígenas, 1 quilombola; divisão por especialidade só no edital."
+        "Provas nas 27 capitais; lotação em Brasília. Vagas: 31 ampla concorrência, 13 negros, 3 PcD, 2 indígenas, 1 quilombola; divisão por especialidade só no edital.",
+        "Até 02/12/2026 o edital não tinha saído. A ANPD prevê publicá-lo em dezembro, mas 18/12 é só a data do cronograma preliminar e depende de ajustes com o Cebraspe. As especialidades das 50 vagas ainda não foram divulgadas."
       ],
       "divergences": [],
       "gaps": [
@@ -429,7 +432,7 @@
       "title": "CGU — Auditor Federal de Finanças e Controle, TI: Desenvolvimento de Sistemas",
       "board": "Cebraspe",
       "areas": ["development", "data", "it_governance"],
-      "status": "registration_closed",
+      "status": "exam_done",
       "registration_start": "2026-10-10",
       "registration_end": "2026-11-04",
       "exam_date": "2026-12-13",
@@ -446,18 +449,19 @@
       "nationwide": false,
       "edital_url": "https://www.cebraspe.org.br/concursos/cgu_26_affc",
       "registration_url": "https://www.cebraspe.org.br/concursos/cgu_26_affc",
-      "source_checked_at": "2026-12-06",
+      "source_checked_at": "2026-12-13",
       "confidence": "high",
       "enrollment_status": "interested",
       "dismissed_reason": null,
       "pinned_slot": 1,
-      "source_url": "https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/41192B02866ED9B1554EDD62CD891996C8B532B2F5F37C8EC30B391371C7F8BF.pdf",
+      "source_url": "https://www.acheconcursos.com.br/noticias/concurso-cgu-tem-30-mil-inscritos-veja-local-de-prova-do-domingo-13-95235",
       "summary": [
         "Edital publicado em 09/10/2026: 60 vagas, 30 delas de TI (10 em Desenvolvimento de Sistemas, 10 em Ciência de Dados, 10 em Infraestrutura), todas no DF.",
         "Prova objetiva (170 itens certo/errado, 5 h) e discursiva no mesmo dia, 13/12/2026.",
         "Pedido de isenção da taxa até 16/10; pagamento até 06/11.",
         "Foco principal de estudo até a prova.",
-        "Convocação (Edital nº 6, 01/12/2026): prova em 13/12 — objetiva às 8h30 (portões 7h–8h, 5 h) e discursiva às 16h (portões 14h30–15h30, 3h30); consulta individual ao local a partir de 07/12. Provas nas 27 capitais."
+        "Convocação (Edital nº 6, 01/12/2026): prova em 13/12 — objetiva às 8h30 (portões 7h–8h, 5 h) e discursiva às 16h (portões 14h30–15h30, 3h30); consulta individual ao local a partir de 07/12. Provas nas 27 capitais.",
+        "Prova aplicada em 13/12/2026. Foram 30.047 inscrições homologadas, 3.147 delas em TI – Desenvolvimento de Sistemas. A consulta individual às respostas da objetiva vai de 15 a 17/12."
       ],
       "divergences": [
         {
@@ -482,7 +486,12 @@
         { "type": "result", "date": "2026-12-18", "label": "gabarito preliminar" },
         { "type": "result", "date": "2027-01-14", "label": "resultado definitivo da objetiva" },
         { "type": "result", "date": "2027-03-23", "label": "resultado provisório da discursiva" },
-        { "type": "result", "date": "2027-04-15", "label": "resultado final da discursiva e do concurso" }
+        { "type": "result", "date": "2027-04-15", "label": "resultado final da discursiva e do concurso" },
+        {
+          "type": "other",
+          "date": "2026-12-15",
+          "label": "consulta individual às respostas da objetiva (15 a 17/12)"
+        }
       ],
       "essay_exam_date": "2026-12-13",
       "salary_note": "Subsídio inicial de R$ 20.000,00 (abril/2026).",
@@ -568,17 +577,18 @@
       "nationwide": false,
       "edital_url": null,
       "registration_url": null,
-      "source_checked_at": "2026-12-06",
+      "source_checked_at": "2026-12-13",
       "confidence": "medium",
       "enrollment_status": "interested",
       "dismissed_reason": null,
       "pinned_slot": 3,
-      "source_url": "https://folha.qconcursos.com/n/concurso-bacen-2026-banca-contratada",
+      "source_url": "https://www.direcaoconcursos.com.br/noticias/concurso-bacen-veto-tecnico-nivel-medio",
       "summary": [
         "Autorizado em 03/07/2026 (Portaria MGI nº 5.508): 170 vagas (100 auditor, 50 técnico, 20 procurador — estes no concurso unificado da AGU).",
         "O cargo de Analista virou Auditor em 01/01/2025; não está confirmado se haverá área de TI como em 2024.",
         "FGV definida e contratada em 18/11/2026 (Contrato nº 8657/2026, cerca de R$ 10,3 milhões, 36 meses, publicado no PNCP em 19/11) para Auditor e Técnico.",
-        "O FAQ do BCB prevê o edital até 30/12/2026 (prazo da portaria: 03/01/2027), com provas cerca de 2 meses depois, em todas as capitais."
+        "O FAQ do BCB prevê o edital até 30/12/2026 (prazo da portaria: 03/01/2027), com provas cerca de 2 meses depois, em todas as capitais.",
+        "Até 03/12/2026 o edital não tinha saído. A Lei 15.563/2026 (DOU de 03/12) teve vetada a exigência de nível superior para Técnico, o que não afeta Auditor. Pela portaria, o edital sai até 03/01/2027 e a prova pelo menos 2 meses depois. Ainda não se sabe se haverá especialidade de TI."
       ],
       "divergences": [],
       "gaps": [
@@ -675,18 +685,19 @@
       "distance_from_home_km": 1030,
       "edital_url": null,
       "registration_url": null,
-      "source_checked_at": "2026-12-06",
+      "source_checked_at": "2026-12-13",
       "confidence": "low",
       "enrollment_status": "not_enrolled",
       "dismissed_reason": null,
       "pinned_slot": null,
-      "source_url": "https://www.novaconcursos.com.br/portal/?p=319402",
+      "source_url": "https://jcconcursos.com.br/noticia/concursos/concurso-bnb-banca-para-nova-selecao-preliminarmente-definida-146929",
       "personal_notes": "Melhor relação salário por hora trabalhada do radar. Cadastro de reserva zerado e tratativas com bancas desde julho de 2026 — o sinal mais forte de edital iminente entre os previstos.",
       "summary": [
         "Melhor relação salário por hora trabalhada do radar.",
         "Edital não saiu em 2026; previsão mais recente (out/2026) é concurso em 2027 com cerca de 400 vagas, banca a definir.",
         "Agregadores citam edital separado de Especialista Técnico em TI (~90 vagas), sem confirmação oficial.",
-        "Lotação na sede, em Fortaleza."
+        "Lotação na sede, em Fortaleza.",
+        "Em 03/12/2026 a Cesgranrio apareceu como banca preliminar de uma nova seleção do BNB: 400 vagas de nível médio, com edital previsto para 2027. A banca não foi anunciada oficialmente, e a notícia não cita cargo de TI."
       ],
       "divergences": [
         {
@@ -706,7 +717,8 @@
       ],
       "gaps": [
         "Banca e data definitivas.",
-        "Se haverá edital específico de Especialista Técnico em TI e quantas vagas."
+        "Se haverá edital específico de Especialista Técnico em TI e quantas vagas.",
+        "Banca: Cesgranrio aparece como preliminar (03/12/2026) e diverge do Cebraspe registrado; falta confirmação oficial."
       ],
       "extra_events": [
         {
@@ -837,7 +849,7 @@
       "title": "DETRAN-AL 2026 — Analista de Trânsito, Análise de Sistemas",
       "board": "Cebraspe",
       "areas": ["development"],
-      "status": "registration_closed",
+      "status": "exam_done",
       "closed_at": "2026-06-09T23:59:59-03:00",
       "registration_start": "2026-05-06",
       "registration_end": "2026-06-09",
@@ -864,20 +876,29 @@
       "exam_city": "Maceió",
       "edital_url": null,
       "registration_url": null,
-      "source_checked_at": "2026-09-17",
+      "source_checked_at": "2026-12-13",
       "confidence": "high",
       "enrollment_status": "not_enrolled",
       "dismissed_reason": null,
       "pinned_slot": null,
-      "source_url": "https://www.cebraspe.org.br/concursos/detran_al_26",
+      "source_url": "https://tribunadosertao.com.br/alagoas/2026/10/28/1008271-governo-de-alagoas-divulga-resultado-do-concurso-do-detran",
       "personal_notes": "Dez vagas imediatas de Análise de Sistemas em Maceió, aceitando Sistemas de Informação explicitamente. Todas as etapas em Maceió. A melhor oportunidade que já apareceu nos critérios do radar — janela perdida sem decisão.",
       "summary": [
         "Dez vagas imediatas de Análise de Sistemas em Maceió, aceitando Sistemas de Informação explicitamente.",
-        "Todas as etapas em Maceió."
+        "Todas as etapas em Maceió.",
+        "Resultado final da objetiva e provisório da discursiva publicados no DOE-AL em 28/10/2026. O resultado final da discursiva estava previsto para 24/11/2026, sem confirmação."
       ],
       "divergences": [],
-      "gaps": [],
-      "extra_events": []
+      "gaps": [
+        "Se o resultado final da discursiva já saiu; a notícia não detalha a área de Análise de Sistemas."
+      ],
+      "extra_events": [
+        {
+          "type": "result",
+          "date": "2026-10-28",
+          "label": "resultado final da objetiva e provisório da discursiva (DOE-AL)"
+        }
+      ]
     },
     {
       "slug": "ufpe-analista-ti-desenvolvimento-2026",
@@ -974,9 +995,9 @@
       "organ_acronym": "IFPI",
       "year": 2026,
       "title": "IFPI 2026 — Analista de Tecnologia da Informação",
-      "board": null,
+      "board": "Comissão do Concurso do IFPI (sem banca externa)",
       "areas": ["development"],
-      "status": "registration_closed",
+      "status": "exam_done",
       "closed_at": "2026-09-13T23:59:59-03:00",
       "registration_start": "2026-08-24",
       "registration_end": "2026-09-13",
@@ -998,17 +1019,23 @@
       "exam_city": "Teresina",
       "edital_url": null,
       "registration_url": null,
-      "source_checked_at": "2026-09-17",
+      "source_checked_at": "2026-12-13",
       "confidence": "medium",
       "enrollment_status": "not_enrolled",
       "dismissed_reason": null,
       "pinned_slot": null,
-      "source_url": "https://blog.grancursosonline.com.br/concurso-ifpi-tae-edital-publicado-2026/",
+      "source_url": "https://www.acheconcursos.com.br/noticias/gabarito-ifpi-2026-veja-quando-sai-o-resultado-das-provas-para-tecnicos-94011",
       "personal_notes": "Concurso TAE com 52 vagas imediatas mais cadastro de reserva. Aceita Ciência da Computação, Engenharia de Computação, ADS e afins.",
-      "summary": ["Concurso TAE com 52 vagas imediatas mais cadastro de reserva."],
+      "summary": [
+        "Concurso TAE com 52 vagas imediatas mais cadastro de reserva.",
+        "Prova objetiva aplicada em 18/10/2026, em Teresina. O cronograma previa o resultado final em 10/12 e a homologação em 14/12/2026; nenhum dos dois foi confirmado até 13/12."
+      ],
       "divergences": [],
       "gaps": [],
-      "extra_events": []
+      "extra_events": [
+        { "type": "result", "date": "2026-12-10", "label": "resultado final (previsão do cronograma)" },
+        { "type": "other", "date": "2026-12-14", "label": "homologação (previsão do cronograma)" }
+      ]
     },
     {
       "slug": "tcdf-anace-gestao-2026",
@@ -1419,7 +1446,7 @@
       "workplace_state": "PB",
       "edital_url": "https://conhecimento.fgv.br/concursos/tjpb26",
       "registration_url": "https://conhecimento.fgv.br/concursos/tjpb26",
-      "source_checked_at": "2026-12-06",
+      "source_checked_at": "2026-12-13",
       "confidence": "high",
       "enrollment_status": "interested",
       "dismissed_reason": null,
@@ -1435,7 +1462,8 @@
         "Aprovação exige 60% da objetiva (36 de 60). Em Desenvolvimento de Sistemas, só as 100 primeiras discursivas são corrigidas. Primeiro critério de desempate (abaixo de 60 anos): maior nota em Específicos.",
         "Específicos de Desenvolvimento de Sistemas cobram Java moderno (Streams, records, sealed classes, virtual threads, Spring Boot, JPA), system design, arquitetura, DevOps (Docker, Kubernetes, Terraform), banco de dados, IA/LLM/RAG, segurança, UI/UX e acessibilidade, além de Python, Dart/Flutter e mobile.",
         "Base comum de TI inclui normas do CNJ (Resoluções 370/2021, 396/2021, 468/2022, 615/2025, 522/2023), PDPJ-Br, PJe, MoReq-Jus e o PDTI do TJPB 2024–2026. Não há Ética nem legislação do tribunal para a área de TI.",
-        "Lotação em qualquer comarca da Paraíba, definida em audiência pública depois da homologação. Validade de 2 anos, prorrogável por mais 2."
+        "Lotação em qualquer comarca da Paraíba, definida em audiência pública depois da homologação. Validade de 2 anos, prorrogável por mais 2.",
+        "Até 13/12/2026 a FGV não publicou nada depois dos recursos de 04/12: nem homologação definitiva das inscrições, nem consulta ao local de prova."
       ],
       "divergences": [],
       "gaps": [
@@ -1496,18 +1524,19 @@
       "distance_from_home_km": 1900,
       "edital_url": null,
       "registration_url": null,
-      "source_checked_at": "2026-11-18",
+      "source_checked_at": "2026-12-13",
       "confidence": "medium",
       "enrollment_status": "interested",
       "dismissed_reason": null,
       "pinned_slot": null,
-      "source_url": "https://folha.qconcursos.com/n/concurso-ibram-df-edital-autorizado-2026",
+      "source_url": "https://jcconcursos.com.br/noticia/concursos/concurso-ibram-df-edital-para-400-vagas-e-cadastros-pode-sair-no-inicio-do-ano-146799",
       "personal_notes": "Edital até abril/2027: a posse cairia depois da formatura (resolve o risco do diploma). DF está dentro das cidades aceitas, mas o custo de vida é maior.",
       "summary": [
         "Autorizado pela Portaria SEEC-DF nº 736, publicada no DODF em 15/10/2026.",
         "100 vagas imediatas (91 Analista + 9 Técnico de Atividades do Meio Ambiente) + cadastro de reserva de até 300.",
         "A lei da carreira prevê três áreas de TI para analista (análise de dados, desenvolvimento de sistemas, suporte e infraestrutura), mas as especialidades deste concurso não foram definidas.",
-        "Último concurso em 2009 (Cespe), sem especialidade de TI. Uma autorização de 2022 (219 vagas) não virou edital."
+        "Último concurso em 2009 (Cespe), sem especialidade de TI. Uma autorização de 2022 (219 vagas) não virou edital.",
+        "Em 26/11/2026 a banca ainda não estava contratada, e o edital pode sair no início de 2027. São 400 vagas no total (100 imediatas + 300 de cadastro de reserva), sem especialidade de TI citada."
       ],
       "divergences": [],
       "gaps": ["Se haverá especialidade de TI e com quantas vagas.", "Banca.", "Data do edital."],
@@ -1606,17 +1635,18 @@
       "distance_from_home_km": 580,
       "edital_url": null,
       "registration_url": null,
-      "source_checked_at": "2026-11-18",
+      "source_checked_at": "2026-12-13",
       "confidence": "medium",
       "enrollment_status": "not_enrolled",
       "dismissed_reason": null,
       "pinned_slot": null,
-      "source_url": "https://concursos.estrategia.com/portal/concurso-sefaz-ba/",
+      "source_url": "https://folha.qconcursos.com/n/concurso-sefaz-ba-2026-banca-contratada",
       "personal_notes": "Nordeste, perto de Maceió. Só vale acompanhar se o edital repetir a especialidade de TI de 2019.",
       "summary": [
         "Cesgranrio escolhida em 22/09/2026; contrato em ajuste; edital previsto para novembro de 2026, ainda não publicado (sem confirmação até 18/11).",
         "Vagas: 200 (100 auditor + 100 agente de tributos) na maioria das fontes; autorização de 24/03/2026 fala em 187.",
-        "Provas por cargo em datas distintas; sem datas definidas."
+        "Provas por cargo em datas distintas; sem datas definidas.",
+        "Em 28/11/2026 o DOE-BA publicou a dispensa de licitação que contrata a Cesgranrio. São 187 vagas (100 de auditor fiscal e 87 de agente de tributos). O edital ainda não tem data, e nenhuma fonte cita especialidade de TI."
       ],
       "divergences": [
         {
@@ -1666,16 +1696,17 @@
       "distance_from_home_km": 1900,
       "edital_url": null,
       "registration_url": null,
-      "source_checked_at": "2026-11-18",
+      "source_checked_at": "2026-12-13",
       "confidence": "low",
       "enrollment_status": "not_enrolled",
       "dismissed_reason": null,
       "pinned_slot": null,
-      "source_url": "https://blog.grancursosonline.com.br/concurso-stj/",
+      "source_url": "https://folha.qconcursos.com/n/concurso-stj-edital-previsao-2029-ploa",
       "personal_notes": "Só um sinal no PLOA 2027 por enquanto. Concurso de 2024 vale até abril/2027.",
       "summary": [
         "PLOA 2027 (22/09/2026) cita nova seleção do STJ, sem cargos, vagas ou cronograma.",
-        "Concurso de 2024 (Cebraspe) teve Análise de Sistemas e Suporte de TI apenas para cadastro de reserva."
+        "Concurso de 2024 (Cebraspe) teve Análise de Sistemas e Suporte de TI apenas para cadastro de reserva.",
+        "Documentos do PLOA 2027 (notícia de 24/09/2026) preveem novo concurso da área de Apoio só em 2029, se o concurso de 2024 (válido até abril/2027) for prorrogado. Para 2027 há 141 provimentos, sem divisão por área."
       ],
       "divergences": [],
       "gaps": ["Se haverá vagas de TI.", "Banca e data do edital."],
@@ -1854,7 +1885,7 @@
       "title": "Concurso Unificado MA (SEAD 01/2026) — STC, Auditor, Tecnologia da Informação",
       "board": "FCC",
       "areas": ["it_governance", "development", "security"],
-      "status": "published",
+      "status": "suspended",
       "registration_start": "2026-12-14",
       "registration_end": "2027-01-29",
       "exam_date": "2027-04-04",
@@ -1882,24 +1913,34 @@
       "exam_city": null,
       "edital_url": "https://dhg1h5j42swfq.cloudfront.net/2026/11/18073454/seadm226_edital_de_abertura_1_17_11_26_publicado.pdf",
       "registration_url": "https://www.concursosfcc.com.br",
-      "source_checked_at": "2026-12-06",
+      "source_checked_at": "2026-12-13",
       "confidence": "high",
       "enrollment_status": "not_enrolled",
       "dismissed_reason": null,
       "pinned_slot": null,
-      "source_url": "https://dhg1h5j42swfq.cloudfront.net/2026/11/18073454/seadm226_edital_de_abertura_1_17_11_26_publicado.pdf",
+      "source_url": "https://folha.qconcursos.com/n/concurso-unificado-ma-suspensao-edital-tce-2026",
       "personal_notes": null,
       "summary": [
         "Edital 01/2026 do concurso unificado do Governo do Maranhão (SEAD), organizado pela FCC, inclui Auditor da STC, área TI (código 32).",
         "Exige diploma de nível superior em Tecnologia da Informação; 3 vagas (2 ampla concorrência, 1 reservada a negros).",
         "Inscrições de 14/12/2026 a 29/01/2027 em concursosfcc.com.br; isenção de 14 a 16/12/2026; taxa de R$ 250.",
         "Provas objetiva e discursiva previstas para 04/04/2027; o candidato escolhe a cidade entre São Luís, Imperatriz, Caxias e outras do MA.",
-        "Atenção: um segundo edital unificado do MA (446 vagas, inscrições de 05/01 a 04/02/2027, prova em 11/04) não tem cargo de TI — não confundir."
+        "Atenção: um segundo edital unificado do MA (446 vagas, inscrições de 05/01 a 04/02/2027, prova em 11/04) não tem cargo de TI — não confundir.",
+        "Suspenso em 11/12/2026 por decisão cautelar do TCE-MA, a pedido da Comissão de Transição de Governo, até o julgamento de mérito. A decisão vale para os dois editais, e as inscrições de 14/12 não abrem. Entre os pontos questionados está o edital de Auditor da STC. A Sead-MA tem 15 dias para responder, e a FCC publicou a 1ª retificação no mesmo dia."
       ],
-      "divergences": [],
+      "divergences": [
+        {
+          "field": "registration_start",
+          "side_a": "inscrições a partir de 14/12/2026 (edital 01/2026)",
+          "side_b": "concurso suspenso pelo TCE-MA em 11/12/2026, sem abertura de inscrições",
+          "likely_reason": "cautelar do TCE-MA posterior ao edital",
+          "confidence": "high"
+        }
+      ],
       "gaps": [
         "Lotação exata (presume-se São Luís, sede da STC; não confirmado no trecho lido).",
-        "Conteúdo programático específico de TI não conferido em detalhe."
+        "Conteúdo programático específico de TI não conferido em detalhe.",
+        "Nova data de inscrições e prova depois da suspensão; o que mudou na 1ª retificação."
       ],
       "extra_events": [
         { "type": "other", "date": "2026-12-14", "label": "início do pedido de isenção (até 16/12)" },
@@ -1908,7 +1949,9 @@
         { "type": "registration_end", "date": "2027-01-29", "label": "fim das inscrições (23h59)" },
         { "type": "fee_deadline", "date": "2027-02-01", "label": "vencimento do DARE" },
         { "type": "exam", "date": "2027-04-04", "label": "provas objetiva e discursiva" },
-        { "type": "result", "date": "2027-04-05", "label": "gabarito preliminar" }
+        { "type": "result", "date": "2027-04-05", "label": "gabarito preliminar" },
+        { "type": "other", "date": "2026-12-11", "label": "TCE-MA suspende o concurso (cautelar)" },
+        { "type": "other", "date": "2026-12-11", "label": "1ª retificação do edital (FCC)" }
       ]
     }
   ]
